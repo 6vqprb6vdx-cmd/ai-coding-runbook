@@ -1,6 +1,6 @@
 ---
 source_url: https://platform.claude.com/docs/en/managed-agents/self-hosted-sandboxes-per-session
-fetched_at: 2026-11-23T08:26:11.079096+00:00
+fetched_at: 2026-11-30T09:16:05.585329+00:00
 fetch_method: mintlify_md
 ---
 
@@ -130,7 +130,7 @@ A poller on the host claims work and calls your script once for each work item. 
     <File filename="Dockerfile">
       ```dockerfile
       FROM your-base-image
-      ARG ANT_VERSION=2.12.1
+      ARG ANT_VERSION=2.14.0
       ARG TARGETARCH
       RUN ARCH=$([ "$TARGETARCH" = "arm64" ] && echo arm64 || echo amd64) && \
           curl -fsSL "https://github.com/anthropics/anthropic-cli/releases/download/v${ANT_VERSION}/ant_${ANT_VERSION}_linux_${ARCH}.tar.gz" \

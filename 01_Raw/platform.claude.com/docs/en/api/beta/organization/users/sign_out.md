@@ -1,6 +1,6 @@
 ---
 source_url: https://platform.claude.com/docs/en/api/beta/organization/users/sign_out
-fetched_at: 2026-11-23T08:26:25.724820+00:00
+fetched_at: 2026-11-30T09:16:23.870520+00:00
 fetch_method: mintlify_md
 ---
 
@@ -134,6 +134,8 @@ Every request must include the beta header `anthropic-beta: admin-user-sign-out-
   - `"experimental-claude-tag-2026-10-21"`
 
   - `"ce-claude-code-managed-settings-2026-10-06"`
+
+  - `"efs-2026-10-01"`
 
   - `"user-profiles-billing-2026-10-01"`
 

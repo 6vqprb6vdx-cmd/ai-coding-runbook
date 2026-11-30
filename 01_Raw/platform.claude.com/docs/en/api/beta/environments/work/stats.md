@@ -1,6 +1,6 @@
 ---
 source_url: https://platform.claude.com/docs/en/api/beta/environments/work/stats
-fetched_at: 2026-11-23T08:26:21.896473+00:00
+fetched_at: 2026-11-30T09:16:19.034979+00:00
 fetch_method: mintlify_md
 ---
 
@@ -126,6 +126,8 @@ Get statistics about the work queue for an environment.
   - `"experimental-claude-tag-2026-10-21"`
 
   - `"ce-claude-code-managed-settings-2026-10-06"`
+
+  - `"efs-2026-10-01"`
 
   - `"user-profiles-billing-2026-10-01"`
 

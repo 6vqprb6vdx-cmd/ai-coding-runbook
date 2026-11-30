@@ -1,6 +1,6 @@
 ---
 source_url: https://platform.claude.com/docs/en/api/beta/environments/list
-fetched_at: 2026-11-23T08:26:21.624451+00:00
+fetched_at: 2026-11-30T09:16:18.675398+00:00
 fetch_method: mintlify_md
 ---
 
@@ -140,6 +140,8 @@ List environments with pagination support.
   - `"experimental-claude-tag-2026-10-21"`
 
   - `"ce-claude-code-managed-settings-2026-10-06"`
+
+  - `"efs-2026-10-01"`
 
   - `"user-profiles-billing-2026-10-01"`
 

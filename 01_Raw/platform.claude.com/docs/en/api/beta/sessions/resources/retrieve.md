@@ -1,6 +1,6 @@
 ---
 source_url: https://platform.claude.com/docs/en/api/beta/sessions/resources/retrieve
-fetched_at: 2026-11-23T08:26:22.306590+00:00
+fetched_at: 2026-11-30T09:16:19.500990+00:00
 fetch_method: mintlify_md
 ---
 
@@ -128,6 +128,8 @@ Get Session Resource
   - `"experimental-claude-tag-2026-10-21"`
 
   - `"ce-claude-code-managed-settings-2026-10-06"`
+
+  - `"efs-2026-10-01"`
 
   - `"user-profiles-billing-2026-10-01"`
 

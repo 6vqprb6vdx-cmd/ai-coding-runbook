@@ -1,6 +1,6 @@
 ---
 source_url: https://platform.claude.com/docs/en/api/beta/organization/mcp_tunnels/retrieve
-fetched_at: 2026-11-23T08:26:26.497186+00:00
+fetched_at: 2026-11-30T09:16:24.821732+00:00
 fetch_method: mintlify_md
 ---
 
@@ -132,6 +132,8 @@ Retrieve a single tunnel in the caller's organization by ID.
   - `"experimental-claude-tag-2026-10-21"`
 
   - `"ce-claude-code-managed-settings-2026-10-06"`
+
+  - `"efs-2026-10-01"`
 
   - `"user-profiles-billing-2026-10-01"`
 
