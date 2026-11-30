@@ -1,6 +1,6 @@
 ---
 source_url: https://code.claude.com/docs/en/plugins/org
-fetched_at: 2026-11-23T08:26:04.849876+00:00
+fetched_at: 2026-11-30T09:15:56.440343+00:00
 fetch_method: mintlify_md
 ---
 
@@ -295,7 +295,8 @@ Most organizations allow the official marketplace and their own, and register bo
       "source": { "source": "github", "repo": "anthropics/claude-plugins-official" }
     },
     "your-marketplace": {
-      "source": { "source": "github", "repo": "your-org/your-marketplace" }
+      "source": { "source": "github", "repo": "your-org/your-marketplace" },
+      "autoUpdate": true
     }
   },
   "enabledPlugins": {
@@ -357,7 +358,8 @@ With any of these mechanisms, the stable group receives this setting:
 {
   "extraKnownMarketplaces": {
     "stable-tools": {
-      "source": { "source": "github", "repo": "your-org/stable-tools" }
+      "source": { "source": "github", "repo": "your-org/stable-tools" },
+      "autoUpdate": true
     }
   }
 }
