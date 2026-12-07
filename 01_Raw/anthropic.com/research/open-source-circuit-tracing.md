@@ -1,6 +1,6 @@
 ---
 source_url: https://www.anthropic.com/research/open-source-circuit-tracing
-fetched_at: 2026-11-16T07:28:24.147324+00:00
+fetched_at: 2026-12-07T09:14:06.680400+00:00
 title: "Open-sourcing circuit-tracing tools \\ Anthropic"
 ---
 
@@ -10,7 +10,7 @@ Our approach is to generate *attribution graphs*, which (partially) reveal the s
 
 This project was led by participants in our [Anthropic Fellows](https://alignment.anthropic.com/2024/anthropic-fellows-program/) program, in collaboration with [Decode Research](https://www.decoderesearch.org/).
 
-![](https://assets.claude.com/e62c861eeef58676ba5b5143cc5fd549f0698463.png?w=3840&q=75&fm=webp&fit=max)
+![](https://assets.claude.com/e62c861eeef58676ba5b5143cc5fd549f0698463.png?w=2560&q=70&fm=webp&fit=max)
 
 An overview of the interactive graph explorer UI on Neuronpedia.
 

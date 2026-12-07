@@ -1,6 +1,6 @@
 ---
 source_url: https://www.anthropic.com/research/zero-days
-fetched_at: 2026-11-09T07:27:30.003036+00:00
+fetched_at: 2026-12-07T09:14:09.332458+00:00
 title: "LLM-discovered 0 days \\ Anthropic"
 ---
 
@@ -127,7 +127,7 @@ This is ongoing work, and we'll have more to share soon—including what we're l
 
 - *Updated the author list*
 
-## Authors & acknowledgements
+## Acknowledgments
 
 ### Contributors
 
