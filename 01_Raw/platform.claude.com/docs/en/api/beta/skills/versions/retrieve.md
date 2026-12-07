@@ -1,6 +1,6 @@
 ---
 source_url: https://platform.claude.com/docs/en/api/beta/skills/versions/retrieve
-fetched_at: 2026-11-30T09:16:21.467145+00:00
+fetched_at: 2026-12-07T09:14:09.305824+00:00
 fetch_method: mintlify_md
 ---
 
@@ -138,6 +138,8 @@ Get Skill Version
   - `"ce-claude-code-managed-settings-2026-10-06"`
 
   - `"efs-2026-10-01"`
+
+  - `"google-managed-data-controls-2026-09-01"`
 
   - `"user-profiles-billing-2026-10-01"`
 

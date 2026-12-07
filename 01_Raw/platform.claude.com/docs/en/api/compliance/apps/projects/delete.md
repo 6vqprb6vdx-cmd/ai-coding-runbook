@@ -1,6 +1,6 @@
 ---
 source_url: https://platform.claude.com/docs/en/api/compliance/apps/projects/delete
-fetched_at: 2026-11-16T07:28:36.874155+00:00
+fetched_at: 2026-12-07T09:14:12.527078+00:00
 fetch_method: mintlify_md
 ---
 
@@ -28,7 +28,7 @@ Project must have no attached chats - returns 409 if chats exist.
 
 - `project_id: string`
 
-  The project ID (tagged ID, e.g., claude_proj_abc123)
+  The project ID, as the list endpoint returns it (e.g., claude_proj_abc123)
 
 ## Headers
 

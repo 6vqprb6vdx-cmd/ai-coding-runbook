@@ -1,6 +1,6 @@
 ---
 source_url: https://platform.claude.com/docs/en/api/beta/dreams/cancel
-fetched_at: 2026-11-30T09:16:21.878814+00:00
+fetched_at: 2026-12-07T09:14:09.527721+00:00
 fetch_method: mintlify_md
 ---
 
@@ -134,6 +134,8 @@ See the [Dreams guide](https://platform.claude.com/docs/en/managed-agents/dreams
   - `"ce-claude-code-managed-settings-2026-10-06"`
 
   - `"efs-2026-10-01"`
+
+  - `"google-managed-data-controls-2026-09-01"`
 
   - `"user-profiles-billing-2026-10-01"`
 

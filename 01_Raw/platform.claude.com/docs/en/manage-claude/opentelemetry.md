@@ -1,6 +1,6 @@
 ---
 source_url: https://platform.claude.com/docs/en/manage-claude/opentelemetry
-fetched_at: 2026-11-23T08:26:13.204270+00:00
+fetched_at: 2026-12-07T09:14:04.392024+00:00
 fetch_method: mintlify_md
 ---
 
@@ -32,7 +32,6 @@ featureMetadata:
     - claude-opus-4-6
     - claude-sonnet-4-6
     - claude-opus-4-5-20251101
-    - claude-sonnet-4-5-20250929
   supportedPlatforms:
     Claude API: beta
     Amazon Bedrock: beta

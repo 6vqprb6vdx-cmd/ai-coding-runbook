@@ -1,6 +1,6 @@
 ---
 source_url: https://platform.claude.com/docs/en/api/beta/organization/compliance_settings
-fetched_at: 2026-11-30T09:16:24.559020+00:00
+fetched_at: 2026-12-07T09:14:10.585647+00:00
 fetch_method: mintlify_md
 ---
 
@@ -131,6 +131,8 @@ organization reads the state inherited from the parent's configuration.
   - `"ce-claude-code-managed-settings-2026-10-06"`
 
   - `"efs-2026-10-01"`
+
+  - `"google-managed-data-controls-2026-09-01"`
 
   - `"user-profiles-billing-2026-10-01"`
 
@@ -361,6 +363,8 @@ compliance settings.
   - `"ce-claude-code-managed-settings-2026-10-06"`
 
   - `"efs-2026-10-01"`
+
+  - `"google-managed-data-controls-2026-09-01"`
 
   - `"user-profiles-billing-2026-10-01"`
 
