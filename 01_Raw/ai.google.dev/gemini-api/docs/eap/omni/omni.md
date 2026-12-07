@@ -1,25 +1,27 @@
 ---
-source_url: https://ai.google.dev/gemini-api/docs/eap/omni/omni?hl=hi
-fetched_at: 2026-11-30T09:16:00.488743+00:00
-title: "Gemini Omni Flash 1.1 (Early Access Program) \u0915\u0940 \u092e\u0926\u0926 \u0938\u0947 \u0935\u0940\u0921\u093f\u092f\u094b \u091c\u0928\u0930\u0947\u091f \u0914\u0930 \u090f\u0921\u093f\u091f \u0915\u0930\u0928\u093e \u00a0|\u00a0 Google AI for Developers"
+source_url: https://ai.google.dev/gemini-api/docs/eap/omni/omni?hl=pt-BR
+fetched_at: 2026-12-07T09:13:58.832332+00:00
+title: "Gerar e editar v\u00eddeos com o Gemini Omni Flash 1.1 (Programa de acesso antecipado) \u00a0|\u00a0 Google AI for Developers"
 ---
 
-![](https://ai.google.dev/_static/images/translated.svg?hl=hi)
+![](https://ai.google.dev/_static/images/translated.svg?hl=pt-br)
 
-Google आपकी पसंदीदा भाषा में कॉन्टेंट का अनुवाद करने के लिए, एआई टेक्नोलॉजी का इस्तेमाल करता है. एआई से मिले अनुवादों में गलतियां हो सकती हैं.
+O Google usa tecnologia de IA na tradução de conteúdos para seu idioma de preferência. As traduções com IA podem ter erros.
 
-# Gemini Omni Flash 1.1 (Early Access Program) की मदद से वीडियो जनरेट और एडिट करना
+# Gerar e editar vídeos com o Gemini Omni Flash 1.1 (Programa de acesso antecipado)
 
-Gemini Omni Flash 1.1 (`gemini-omni-1.1-eap`) एक मल्टीमॉडल है. यह बेहतर परफ़ॉर्मेंस देता है. इसे वीडियो जनरेट करने, उनमें बदलाव करने, और सिनमैटिक कंट्रोल के लिए डिज़ाइन किया गया है.
-Gemini Omni Flash 1.1, Gemini Omni Flash के पिछले वर्शन की जगह ले लेता है. इसमें जनरेट की गई इमेज की क्वालिटी बेहतर होती है. साथ ही, इसमें नेटिव मल्टीमॉडल और वीडियो एडिटिंग की सुविधाएँ मिलती हैं:
+O Gemini Omni Flash 1.1 (`gemini-omni-1.1-eap`) é um modelo multimodal de alta performance projetado para geração, edição e controle cinematográfico de vídeos em alta velocidade.
+O Gemini Omni Flash 1.1 substitui completamente as versões anteriores do Gemini Omni Flash, oferecendo qualidade de geração aprimorada, multimodalidade nativa e recursos de edição de vídeo com estado:
 
-- **मल्टीमॉडल की सुविधा:** यह टेक्स्ट, इमेज, ऑडियो, और वीडियो को एक साथ प्रोसेस करता है. इससे आपको ज़्यादा सटीक, एक जैसा, और कंट्रोल किया जा सकने वाला आउटपुट मिलता है.
-- **बातचीत करके वीडियो में बदलाव करना:** यह सुविधा, [Interactions API](https://ai.google.dev/gemini-api/docs/interactions-overview?hl=hi) की मदद से काम करती है. इसकी मदद से, नैचुरल लैंग्वेज में बातचीत करके, वीडियो में बार-बार बदलाव किया जा सकता है. आपको जो बदलाव करने हैं उनके बारे में बताएं. मॉडल, वीडियो के उन हिस्सों को सुरक्षित रखते हुए बदलाव करेगा जिन्हें आपको रखना है.
-- **दुनिया के बारे में जानकारी:** Gemini Omni, फ़िज़िक्स की समझ को इतिहास, विज्ञान, और सांस्कृतिक संदर्भ के बारे में Gemini की जानकारी के साथ जोड़ता है. इससे फ़ोटो को ज़्यादा असली दिखाने से लेकर, कहानी को ज़्यादा दिलचस्प बनाने तक के काम किए जा सकते हैं.
+- **Multimodalidade nativa**:processa texto, imagem, áudio e vídeo simultaneamente, oferecendo uma saída mais coesa, consistente e controlável.
+- **Edição conversacional:** ativada pela [API
+  Interactions](https://ai.google.dev/gemini-api/docs/interactions-overview?hl=pt-br), permite refinar
+  e editar seus vídeos de forma iterativa por meio de conversas em linguagem natural. Descreva o que você quer mudar, e o modelo aplica a edição preservando as partes do vídeo que você quer manter.
+- **Conhecimento do mundo**:o Gemini Omni combina uma compreensão da física com o conhecimento do Gemini sobre história, ciência e contexto cultural, preenchendo a lacuna entre o fotorrealismo e a narrativa significativa.
 
-## टेक्स्ट से वीडियो जनरेट करने की सुविधा
+## Geração de texto para vídeo
 
-टेक्स्ट प्रॉम्प्ट की मदद से वीडियो जनरेट करें. मॉडल, आपके दिए गए टेक्स्ट के ब्यौरे के आधार पर ऑडियो के साथ एक वीडियो जनरेट करता है. बेहतर नतीजों के लिए, सीन के बारे में जानकारी, कैमरा मूवमेंट, रोशनी, और मूड जैसी जानकारी के साथ प्रॉम्प्ट लिखें.
+Gere um vídeo com base em um comando de texto. O modelo gera um vídeo com áudio com base na sua descrição de texto. Escreva comandos com detalhes como descrição da cena, movimento da câmera, iluminação e clima para melhores resultados.
 
 ### Python
 
@@ -65,12 +67,12 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
 }'
 ```
 
-### REST रिस्पॉन्स स्कीमा
+### Esquema de resposta REST
 
-सुविधा के हिसाब से तय की गई कीमत वाला फ़ील्ड `interaction.output_video`, **एसडीके टूल के लिए ही उपलब्ध है**.
-REST API का सीधे तौर पर इस्तेमाल करते समय, `steps` ऐरे से वीडियो आउटपुट पाएं.
+O campo de conveniência `interaction.output_video` é **somente do SDK**.
+Receba a saída de vídeo da matriz `steps` ao usar a API REST diretamente.
 
-**REST JSON का रॉ स्ट्रक्चर:**
+**Estrutura JSON REST bruta:**
 
 ```
 {
@@ -95,9 +97,9 @@ REST API का सीधे तौर पर इस्तेमाल करत
 }
 ```
 
-### आसपेक्ट रेशियो कंट्रोल करना
+### Controlar a proporção
 
-पोर्ट्रेट वीडियो बनाने के लिए, `aspect_ratio` को `"9:16"` पर सेट करें. लैंडस्केप (`16:9`) डिफ़ॉल्ट रूप से सेट होता है.
+Defina `aspect_ratio` como `"9:16"` para criar vídeos no modo retrato. A paisagem (`16:9`) é o padrão.
 
 ### Python
 
@@ -155,11 +157,11 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
 }'
 ```
 
-### समस्या हल करने से जुड़े कंट्रोल
+### Controles de resolução
 
-#### 360 पिक्सल ड्राफ़्ट मोड
+#### Modo rascunho de 360p
 
-`response_format` में `resolution: "360p"` का इस्तेमाल करके, कम टोकन इस्तेमाल करके, करीब दो गुना तेज़ी से हल्की झलक वाली क्लिप जनरेट करें.
+Use `resolution: "360p"` em `response_format` para gerar clipes de visualização leves aproximadamente duas vezes mais rápido com consumo reduzido de tokens.
 
 ### Python
 
@@ -208,9 +210,9 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
   }'
 ```
 
-#### हाई रिज़ॉल्यूशन (1080 पिक्सल और 4K)
+#### Alta resolução (1080p e 4K)
 
-`response_format` में `resolution` को `"1080p"` या `"4k"` पर सेट करके, हाई रिज़ॉल्यूशन वाले वीडियो जनरेट करें.
+Defina `resolution` como `"1080p"` ou `"4k"` em `response_format` para gerar vídeos nítidos de alta resolução.
 
 ### Python
 
@@ -259,15 +261,15 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
   }'
 ```
 
-## इमेज से वीडियो जनरेट करने की सुविधा
+## Geração de vídeo a partir de imagens
 
-टेक्स्ट प्रॉम्प्ट के साथ रेफ़रंस इमेज दी जा सकती हैं. आपके प्रॉम्प्ट के हिसाब से, मॉडल यह तय करेगा कि इमेज का इस्तेमाल कैसे किया जाए. इससे प्रॉडक्ट की फ़ोटो, इलस्ट्रेशन या फ़ोटोग्राफ़ को हकीकत में बदला जा सकेगा.
+Você pode fornecer imagens de referência com seu comando de texto. Dependendo do comando, o modelo vai decidir como usar a imagem, vida a fotos de produtos, ilustrações ou fotografias.
 
-यहां दिए गए उदाहरण में, पानी से बाहर कूदती हुई मछली की ड्राइंग की रेफ़रंस इमेज का इस्तेमाल करने का तरीका बताया गया है:
+O exemplo a seguir mostra como usar uma imagem de referência de um desenho de um peixe pulando da água:
 
-![पानी से बाहर छलांग लगाती हुई मछली का ड्रॉइंग](https://ai.google.dev/static/gemini-api/docs/images/fish-jumping-inputimage.png?hl=hi)
+![Desenho de um peixe pulando da água](https://ai.google.dev/static/gemini-api/docs/images/fish-jumping-inputimage.png?hl=pt-br)
 
-इस प्रॉम्प्ट का इस्तेमाल करके:
+Com o seguinte comando:
 
 ```
 turn this into realistic footage, using the drawing only as a guide for movement, do not show the drawing in the final video
@@ -326,10 +328,10 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
 }'
 ```
 
-### विषय का रेफ़रंस
+### Referência de assunto
 
-रेफ़रंस इमेज के तौर पर दिए गए विषयों को शामिल करके, वीडियो जनरेट किया जा सकता है.
-उदाहरण के लिए, यहाँ दिए गए कोड में बिल्ली और ऊन की दो इमेज दी गई हैं. इससे बिल्ली के ऊन से खेलने का वीडियो जनरेट किया जा सकता है.
+Você pode gerar um vídeo incorporando assuntos específicos fornecidos como imagens de referência.
+Por exemplo, o código a seguir mostra como fornecer duas imagens de um gato e um fio para gerar um vídeo do gato brincando com o fio.
 
 ### Python
 
@@ -387,17 +389,17 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
 }'
 ```
 
-### टास्क पैरामीटर
+### Parâmetro de tarefas
 
-जनरेशन टास्क को साफ़ तौर पर तय करने के लिए, `generation_config` में जाकर `video_config` में `task` पैरामीटर को सेट किया जा सकता है. हालांकि, ऐसा करना ज़रूरी नहीं है. अगर इसे सेट नहीं किया जाता है, तो मॉडल, प्रॉम्प्ट और इनपुट मीडिया के आधार पर सही मोड का अपने-आप पता लगाता है.
+Você pode definir o parâmetro `task` em `video_config` em `generation_config` para definir explicitamente a tarefa de geração. Se não estiver definido, o modelo vai determinar automaticamente o modo apropriado com base no comando e na mídia de entrada.
 
-`task` के लिए इस्तेमाल की जा सकने वाली वैल्यू में ये शामिल हैं:
+Os valores `task` aceitos incluem:
 
-- `text_to_video`: सिर्फ़ टेक्स्ट प्रॉम्प्ट से वीडियो जनरेट करता है.
-- `image_to_video`: यह सुविधा, एक या दो सोर्स इमेज (शुरुआती फ़्रेम और वैकल्पिक तौर पर आखिरी फ़्रेम) से वीडियो जनरेट करती है.
-- `reference_to_video`: यह विकल्प, रेफ़रंस के तौर पर दिए गए मीडिया का इस्तेमाल करके वीडियो जनरेट करता है.
-- `edit`: इससे मौजूदा वीडियो में बदलाव किया जाता है.
-- `extend`: इससे मौजूदा वीडियो क्लिप की अवधि बढ़ाई जाती है.
+- `text_to_video`: gera vídeo apenas com base em um comando de texto.
+- `image_to_video`: gera vídeo com base em uma ou duas imagens de origem (frame inicial e frame final opcional).
+- `reference_to_video`: gera vídeo usando a mídia fornecida como referência.
+- `edit`: modifica um vídeo atual.
+- `extend`: estende um clipe de vídeo atual.
 
 ### Python
 
@@ -474,11 +476,11 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
   }'
 ```
 
-### कीफ़्रेम इंटरपोलेशन
+### Interpolação de frames-chave
 
-ऐसा वीडियो जनरेट करें जो शुरुआती फ़्रेम से आखिरी फ़्रेम तक लगातार चलता रहे. यह सुविधा, कैमरा ऑर्बिट, ज़ूम इफ़ेक्ट, टाइमलैप्स प्रोग्रेशन, और बिना रुकावट के लूप होने वाली क्लिप के लिए सबसे सही है.
+Gere vídeos contínuos que fazem a transição suave entre um frame inicial e um frame final. Isso é ideal para órbitas de câmera, efeitos de zoom, progressões de lapso de tempo e clipes de looping contínuos.
 
-इनपुट ऐरे में दोनों इमेज के साथ-साथ, मनचाहे मोशन के बारे में जानकारी दें:
+Forneça as duas imagens na matriz de entrada com uma descrição do movimento desejado:
 
 ### Python
 
@@ -565,11 +567,11 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
   }'
 ```
 
-## स्टेटफ़ुल वीडियो एडिटिंग
+## Edição de vídeo com estado
 
-कोई वीडियो जनरेट करें और फ़ॉलो-अप प्रॉम्प्ट का इस्तेमाल करके, उसमें बार-बार बदलाव करें. हर जवाब, पिछले जवाब के आधार पर तैयार किया जाता है. मॉडल को वीडियो के कॉन्टेक्स्ट के बारे में पता होता है. इसलिए, यह आपके बदलावों को लागू करता है. साथ ही, उन एलिमेंट को बनाए रखता है जिनके बारे में आपने नहीं बताया है. पिछला वीडियो फिर से अपलोड किए बिना, बातचीत के इतिहास और जनरेट किए गए वीडियो की स्थिति को ट्रैक करने के लिए, `previous_interaction_id` का इस्तेमाल करें.
+Gere um vídeo e edite-o de forma iterativa usando comandos de acompanhamento. Cada turno se baseia no resultado anterior. O modelo lembra o contexto do vídeo, aplicando as mudanças e preservando os elementos que você não mencionou. Use `previous_interaction_id` para acompanhar o histórico de conversas e o estado do vídeo gerado sem fazer o upload do vídeo anterior.
 
-यहां दिए गए उदाहरण में, पहला वीडियो जनरेट करने और फिर उसमें बदलाव करने का तरीका बताया गया है:
+O exemplo a seguir demonstra como gerar um primeiro vídeo e editá-lo:
 
 ### Python
 
@@ -629,17 +631,18 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
 }'
 ```
 
-शुरुआती वीडियो का उदाहरण:
+Exemplo de um vídeo inicial:
 
-बदलाव किए गए वीडियो का उदाहरण:
+Exemplo de um vídeo editado:
 
-बातचीत के हर टर्न में, एक नया वीडियो जनरेट होता है. मॉडल को पिछले टर्न का कॉन्टेक्स्ट समझ में आता है. इससे आपको पूरी सीन को फिर से डिस्क्राइब किए बिना, छोटे-छोटे बदलाव करने में मदद मिलती है. जैसे, लाइटिंग को अडजस्ट करना और बैकग्राउंड बदलना.
+Cada turno na conversa produz um novo vídeo. O modelo entende o contexto de turnos anteriores, permitindo que você faça mudanças incrementais, como ajustar a iluminação e trocar planos de fundo, sem descrever novamente toda a cena.
 
-### अपने वीडियो में बदलाव करना
+### Editar seus próprios vídeos
 
-अपने वीडियो अपलोड करने के लिए, [Files API](https://ai.google.dev/gemini-api/docs/files?hl=hi) का इस्तेमाल करें. इसके बाद, Gemini Omni Flash 1.1 की मदद से उनमें बदलाव करें.
+Faça upload dos seus vídeos usando a [API Files](https://ai.google.dev/gemini-api/docs/files?hl=pt-br) para editá-los
+com o Gemini Omni Flash 1.1.
 
-यहां दिए गए उदाहरण में, इस ओरिजनल वीडियो में बदलाव करने का तरीका बताया गया है:
+O exemplo a seguir mostra como editar o vídeo original:
 
 ### Python
 
@@ -732,11 +735,11 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
   }'
 ```
 
-बदलाव किए गए वीडियो का उदाहरण:
+Exemplo de um vídeo editado:
 
-## वीडियो में सीन को लंबा बनाने की सुविधा
+## Extensão de cena
 
-पिछले कॉन्टेक्स्ट का इस्तेमाल करके, मौजूदा वीडियो क्लिप को लंबा करें. Gemini Omni Flash 1.1, पिछले मोशन और सीन कंपोज़िशन का विश्लेषण करता है. इससे, लंबे शॉट में निरंतरता, किरदार की पहचान, और आस-पास के माहौल की रोशनी को बनाए रखने में मदद मिलती है.
+Estenda os clipes de vídeo atuais usando o contexto anterior. O Gemini Omni Flash 1.1 analisa o movimento anterior e a composição da cena para manter a continuidade, a identidade do personagem e a iluminação ambiental em todo o plano estendido.
 
 ### Python
 
@@ -808,11 +811,11 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
   }'
 ```
 
-## यूआरआई की मदद से वीडियो वापस पाना
+## Como extrair vídeos com um URI
 
-4 एमबी से ज़्यादा साइज़ वाले जनरेट किए गए वीडियो वापस पाने के लिए, `delivery="uri"` पैरामीटर
-`response_format` का इस्तेमाल करें.
-इससे Google से होस्ट किया गया यूआरआई मिलता है. इसे तब तक पोल किया जा सकता है, जब तक वीडियो डाउनलोड करने से पहले `ACTIVE` न हो जाए.
+Use o parâmetro `delivery="uri"` em
+`response_format` para extrair vídeos gerados maiores que 4 MB.
+Isso retorna um URI hospedado pelo Google que você pode consultar até que o vídeo esteja `ACTIVE` antes de fazer o download.
 
 ### Python
 
@@ -927,7 +930,7 @@ curl -L -X GET "https://generativelanguage.googleapis.com/v1beta/files/$FILE_ID:
 echo "Done! Video saved to output.mp4"
 ```
 
-**REST JSON का रॉ स्ट्रक्चर (यूआरआई):**
+**Estrutura JSON REST bruta (URI):**
 
 ```
 {
@@ -952,107 +955,109 @@ echo "Done! Video saved to output.mp4"
 }
 ```
 
-## सबसे सही तरीके
+## Práticas recomendadas
 
-- **बड़े वीडियो के लिए यूआरआई डिलीवरी का इस्तेमाल करें:** अगर वीडियो का साइज़ 4 एमबी से ज़्यादा है (उपलब्ध होने पर >720p), तो पेलोड के साइज़ की सीमा से बचने के लिए, `response_format` में `delivery="uri"` का इस्तेमाल करें.
-- **ऑप्टिमाइज़ की गई परफ़ॉर्मेंस:** तेज़ी से और सिंक्रोनस तरीके से यूनेरी जनरेट करने के लिए, `background=false`, `store=false`, और `stream=false` सेट करें. ध्यान दें कि `store=false` सेटिंग का मतलब है कि जनरेट किए गए वीडियो में, `previous_interaction_id` का इस्तेमाल करके बाद के चरणों में बदलाव नहीं किया जा सकेगा.
-- **प्रॉम्प्ट की सटीक जानकारी:** ज़्यादा जानकारी के लिए, [प्रॉम्प्ट के लिए दिशा-निर्देश](#prompt-guide) सेक्शन देखें.
+- **Usar a entrega de URI para vídeos grandes:** para vídeos maiores que 4 MB (>720p
+  quando disponível), use `delivery="uri"` em `response_format` para evitar limites de tamanho do payload.
+- **Performance otimizada**:defina `background=false`, `store=false` e `stream=false` para uma geração unária síncrona mais rápida. Observação: a definição de `store=false` significa que o vídeo gerado não poderá ser editado em turnos subsequentes usando o `previous_interaction_id`.
+- **Precisão do comando**:consulte a seção de [orientações sobre comandos](#prompt-guide) para
+  mais detalhes.
 
-## सीमाएं
+## Limitações
 
-- यूरोपियन इकनॉमिक एरिया, स्विट्ज़रलैंड, और यूनाइटेड किंगडम में, नाबालिगों की इमेज अपलोड करने और उनमें बदलाव करने की सुविधा उपलब्ध नहीं है.
-- पहचाने जा सकने वाले कुछ लोगों की इमेज अपलोड करने और उनमें बदलाव करने की सुविधा उपलब्ध नहीं है.
-- फ़िलहाल, अपलोड किए गए वीडियो में बदलाव करने की सुविधा, यूरोपियन इकनॉमिक एरिया (ईईए), स्विट्ज़रलैंड, और यूनाइटेड किंगडम में रहने वाले लोगों के लिए उपलब्ध नहीं है. हालांकि, मॉडल से जनरेट किए गए वीडियो में बदलाव किया जा सकता है.
-- एपीआई के मौजूदा वर्शन में, ऑडियो रेफ़रंस अपलोड करने की सुविधा उपलब्ध नहीं है.
-- एपीआई स्कीमा में, तीन सेकंड तक की अवधि वाले वीडियो के रेफ़रंस स्वीकार किए जाते हैं. हालांकि, फ़िलहाल मॉडल इन्हें सही तरीके से प्रोसेस नहीं करता है.
-- एक से ज़्यादा वीडियो के कॉन्टेंट का हवाला देने या उनके बारे में तर्क देने की सुविधा उपलब्ध नहीं है. एक साथ कई वीडियो का इस्तेमाल करने पर, मॉडल की परफ़ॉर्मेंस खराब हो सकती है या अनचाहे नतीजे मिल सकते हैं.
-- वीडियो एक्सटेंशन और वीडियो इंटरपोलेशन (पहले और आखिरी फ़्रेम के बीच वीडियो जनरेट करना) मौजूद नहीं है.
-- आवाज़ में बदलाव करने की सुविधा मौजूद नहीं है.
-- प्रोविज़न किए गए थ्रूपुट की सुविधा काम नहीं करती.
-- सिस्टम के निर्देशों, टेंपरेचर, `top_p`, स्टॉप सीक्वेंस, और नेगेटिव प्रॉम्प्ट मौजूद नहीं हैं (आप अपने नेगेटिव को सामान्य प्रॉम्प्ट में डाल सकते हैं: जैसे, "X मत करो").
-- मीडिया सोर्स के तौर पर YouTube वीडियो का इस्तेमाल नहीं किया जा सकता.
+- O upload e a edição de imagens que contenham menores de idade não são aceitos no Espaço Econômico Europeu, na Suíça e no Reino Unido.
+- O upload e a edição de imagens que contenham determinadas pessoas reconhecíveis não são aceitos.
+- A edição de vídeos enviados não está disponível para usuários no Espaço Econômico Europeu (EEE), na Suíça e no Reino Unido. No entanto, a edição de vídeos gerados pelo modelo é aceita.
+- O upload de referências de áudio não é aceito na versão atual da API.
+- As referências de vídeo com duração de até 3 segundos são aceitas pelo esquema da API, mas não são processadas corretamente pelo modelo no momento.
+- Não há suporte para referências ou raciocínio em vários vídeos. Tentar comandos de vários vídeos pode resultar em desempenho degradado do modelo ou saídas inesperadas.
+- A extensão e a interpolação de vídeo (geração de vídeo entre um primeiro e um último frame) não são aceitas.
+- A edição de voz não é aceita.
+- A capacidade de processamento provisionada não é aceita.
+- Instruções do sistema, temperatura, `top_p`, sequências de parada e comandos negativos não são aceitos. Você pode colocar seus negativos no comando normal, por exemplo, "Não faça X".
+- O uso de vídeos do YouTube como fonte de mídia não é aceito.
 
-## तकनीकी जानकारी
+## Detalhes técnicos
 
-- जनरेट किए गए सभी वीडियो में SynthID वॉटरमार्क शामिल होता है. यह दर्शकों को दिखता नहीं है, लेकिन इसकी पहचान प्रोग्राम के हिसाब से की जा सकती है, ताकि वीडियो के सोर्स की पुष्टि की जा सके.
-- वीडियो जनरेट होने में लगने वाला समय, वीडियो की अवधि, रिज़ॉल्यूशन, और मौजूदा एपीआई लोड के आधार पर अलग-अलग होता है. ज़्यादा अवधि और बेहतर रिज़ॉल्यूशन वाले वीडियो जनरेट होने में ज़्यादा समय लगता है.
-- कॉन्टेंट को सुरक्षित रखने के लिए फ़िल्टर, इनपुट प्रॉम्प्ट और जनरेट किए गए वीडियो, दोनों पर लागू होते हैं. ये फ़िल्टर, आपके देश/इलाके के हिसाब से लागू होते हैं. इस्तेमाल से जुड़ी नीतियों का उल्लंघन करने वाले प्रॉम्प्ट को ब्लॉक कर दिया जाएगा.
-- अंग्रेज़ी (EN) पूरी तरह से काम करती है. हालांकि, अन्य भाषाओं का आकलन नहीं किया गया है. इसलिए, हो सकता है कि वे काम करें, लेकिन नतीजे अलग-अलग हो सकते हैं.
+- Todos os vídeos gerados incluem marcas-d'água do SynthID, que são invisíveis para os espectadores, mas podem ser detectadas programaticamente para verificação de procedência.
+- Os tempos de geração de vídeo variam com base na duração, resolução e carga atual da API. Vídeos mais longos e de maior resolução levam mais tempo para serem gerados.
+- Os filtros de segurança de conteúdo são aplicados aos comandos de entrada e ao vídeo gerado (e dependem da sua região). Os comandos que violam as políticas de uso serão bloqueados.
+- O inglês (EN) é totalmente aceito, mas outros idiomas não foram avaliados. Portanto, eles podem funcionar, mas os resultados podem variar.
 
-## Gemini Omni Flash के लिए प्रॉम्प्ट के लिए गाइड
+## Guia de comandos do Gemini Omni Flash
 
-इस सेक्शन में, Gemini Omni Flash को असरदार तरीके से प्रॉम्प्ट करने के बारे में सुझाव और उदाहरण दिए गए हैं.
+Esta seção contém dicas e exemplos de como usar o Gemini Omni Flash de forma eficaz.
 
-### एक सीन
+### Cena única
 
-डिफ़ॉल्ट रूप से, Omni Flash कुछ अलग-अलग शॉट वाला वीडियो बनाने की कोशिश करेगा.
-यह प्रॉम्प्ट के आधार पर, दिलचस्प कहानी बनाने की कोशिश करेगा.
+Por padrão, o Omni Flash tenta criar um vídeo com alguns planos diferentes.
+Ele tenta criar uma narrativa interessante com base no comando.
 
-अगर आपको आउटपुट वीडियो में सिर्फ़ एक सीन चाहिए, तो आपको इसके लिए प्रॉम्प्ट देना होगा:
+Se você precisar que o vídeo de saída contenha uma única cena, faça o comando:
 
-- एक ही सीन में बिना किसी रुकावट के
-- एक ही वीडियो में लगातार
-- सीन में कोई कट नहीं है
+- Em uma única cena ininterrupta
+- Em um único plano contínuo
+- Sem cortes de cena
 
-उदाहरण के लिए:
+Exemplo:
 
 ```
 Continuous, unbroken handheld shot of a fluffy tabby cat sitting on a sunny windowsill, looking out into a leafy garden. The cat's tail twitches slowly, and its ears rotate slightly toward ambient noises. Sunbeams illuminate dust motes in the air. Sound design: Gentle breeze, distant bird chirps. No dialogue.
 ```
 
-### अनचाहे एलिमेंट हटाना
+### Remover elementos indesejados
 
-अगर जनरेट किए गए वीडियो में ऐसी चीज़ें शामिल हैं जो आपको नहीं चाहिए, तो उन्हें हटाने के लिए सामान्य नेगेटिव प्रॉम्प्ट शामिल करें:
+Se o vídeo gerado contiver coisas que você não quer, inclua comandos negativos simples para evitá-las:
 
-- कोई डायलॉग नहीं है
-- कोई भी सजावटी आइटम नहीं
-- कोई अतिरिक्त साउंड इफ़ेक्ट नहीं
+- Sem diálogo
+- Sem ornamentos
+- Sem efeitos sonoros extras
 
-### बदलाव करने के लिए प्रॉम्प्ट
+### Comandos para edição
 
-वीडियो एडिटिंग के लिए, आसान प्रॉम्प्ट सबसे सही तरीके से काम करते हैं. ज़्यादा जानकारी वाले प्रॉम्प्ट से, अनचाहे बदलाव हो सकते हैं.
+Comandos simples funcionam melhor para edição de vídeo. Comandos excessivamente descritivos podem levar a mudanças não intencionais.
 
-यहां सामान्य एडिटिंग के प्रॉम्प्ट के कुछ और उदाहरण दिए गए हैं:
+Confira outros exemplos de comandos de edição simples:
 
-- इस वीडियो को ऐनिमे में बदलो
-- इस व्यक्ति को फ़ैशन वाली टोपी पहनाओ
-- रोशनी में बदलाव करके इसे और ज़्यादा नाटकीय बनाओ
-- साइन पर मौजूद टेक्स्ट को बदलकर "Omni Flash" लिखो
+- Transforme este vídeo em anime
+- Coloque um chapéu elegante nessa pessoa
+- Mude a iluminação para ser mais dramática
+- Mude o texto na placa para "Omni Flash"
 
-वीडियो के किसी पहलू में बदलाव करते समय, `"Keep everything else the same"` को शामिल करें, ताकि विज़ुअल में एकरूपता बनी रहे.
+Ao editar um aspecto específico do vídeo, inclua `"Keep everything else the same"` para manter a consistência visual.
 
-इस तकनीक को लागू करने का तरीका दिखाने के लिए, यहां कुछ उदाहरण दिए गए हैं:
+Confira alguns exemplos de como aplicar essa técnica:
 
-- **ऐसा करने से बचें:** `In the video of the man sitting on the sofa, please add a small
+- **O que evitar:** `In the video of the man sitting on the sofa, please add a small
   black cat that runs from the right side of the screen, jumps onto his lap,
   and then he starts to stroke its head while looking down.`
-  - **आसान बनाएं:** `Add a cat that jumps onto his lap, he begins to pet it.
+  - **Simplifica** `Add a cat that jumps onto his lap, he begins to pet it.
     Keep everything else the same.`
-- **ऐसा करने से बचें:** `Please remove the cell phone that the person is holding in
+- **O que evitar** `Please remove the cell phone that the person is holding in
   their hand and fill in the background so it looks like they are just holding
   their hand empty.`
-  - **आसान बनाएं:** `Make the phone invisible. Keep everything else the
+  - **Simplifica** `Make the phone invisible. Keep everything else the
     same.`
 
-### ऑडियो के लिए प्रॉम्प्ट देना
+### Comandos de áudio
 
-डिफ़ॉल्ट रूप से, मॉडल किसी वीडियो के लिए सही ऑडियो ट्रैक जनरेट करने की कोशिश करेगा. ऐसा हो सकता है कि आपको हमेशा इस तरह के सुझाव न चाहिए हों. अपने प्रॉम्प्ट का इस्तेमाल करके, आपको जिस तरह का ऑडियो चाहिए उसके बारे में बताया जा सकता है. अगर आपको अपने वीडियो में संगीत जोड़ना है, तो ऐसा करना खास तौर पर ज़रूरी है:
+Por padrão, o modelo tenta gerar uma faixa de áudio apropriada para um vídeo. Isso nem sempre é o que você quer. Você pode usar o comando para descrever o tipo de áudio que quer. Isso é especialmente importante se você quiser música no seu vídeo:
 
-- बैकग्राउंड में शांत संगीत शामिल करें
-- वीडियो में हाई एनर्जी टेक्नो बीट है
-- बैकग्राउंड में रेडियो ब्रॉडकास्ट का ऑडियो चल रहा है. इसमें एक गाना बज रहा है. ऑडियो की क्वालिटी बहुत खराब है
+- Inclua música de fundo calma
+- O vídeo tem uma batida techno de alta energia
+- O áudio é uma transmissão de rádio baixa e metálica no plano de fundo, tocando uma música
 
-### समय इवेंट
+### Marcação de tempo de eventos
 
-वीडियो में किसी खास समय पर होने वाली चीज़ों के लिए प्रॉम्प्ट दिया जा सकता है. इसके लिए, सटीक सिंटैक्स की ज़रूरत नहीं होती. साथ ही, नैचुरल लैंग्वेज का इस्तेमाल किया जा सकता है. यह सुविधा, सीन कट, रिदम या रैपिड फ़ायर सीक्वेंस बनाने में खास तौर पर मददगार होती है.
-उदाहरणों के लिए, यहां दिया गया लेख पढ़ें:
+Você pode fazer comandos para que as coisas aconteçam em momentos específicos do vídeo. Não é necessária uma sintaxe precisa, e você pode usar linguagem natural. Isso é especialmente útil para criar seus próprios cortes de cena, ritmo ou sequências rápidas.
+Confira os exemplos a seguir:
 
-- तीन सेकंड बाद, एक महिला सीन में दिखती है.
-- पांच सेकंड पर, बैकग्राउंड ऑडियो में कोरस शुरू होता है.
-- हर दो सेकंड में एक नया फ़्रेम दिखता है.
-- तेज़ी से सीन बदलने वाले सीक्वेंस में, हर आधे सेकंड (24fps पर 12 फ़्रेम) में सीन को नई जगह पर बदलें.
+- Após 3 segundos, uma mulher entra na cena.
+- Aos 5 segundos, o refrão começa no áudio de fundo.
+- A cada 2 segundos, corte para um novo frame.
+- Em uma sequência rápida, a cada meio segundo (12 frames a 24 fps), mude a cena para um novo local.
 
-टाइमकोड सिंटैक्स का भी इस्तेमाल किया जा सकता है:
+Você também pode usar uma sintaxe de código de tempo:
 
 ```
 [0-3s] A person is walking
@@ -1060,33 +1065,34 @@ Continuous, unbroken handheld shot of a fluffy tabby cat sitting on a sunny wind
 [6-10s] They start running
 ```
 
-### मेटा प्रॉम्प्टिंग
+### Metacomandos
 
-Gemini Omni Flash को वीडियो जनरेट करने के सामान्य सिद्धांतों या क्वालिटी पर ध्यान देने के लिए कहा जा सकता है:
+Você pode pedir ao Gemini Omni Flash para prestar atenção às qualidades ou princípios gerais da geração de vídeo:
 
-- बारीकियों से लैस और पूरी तरह से असली दिखने वाला सीन बनाने के लिए, माइक्रो-डिटेल, एक्सप्रेशन, और टाइमिंग का ध्यान रखें.
-- किरदारों और माहौल के बारे में ज़्यादा से ज़्यादा जानकारी दें.
-  किरदारों के लिए, कॉस्ट्यूम डिज़ाइन के सिद्धांतों को लागू करना. सीन में मौजूद लोगों, चीज़ों, और ऑब्जेक्ट के बारे में सटीक जानकारी दें.
-- बैकग्राउंड के एलिमेंट में ज़्यादा से ज़्यादा जानकारी शामिल करें, ताकि सीन असली और नैचुरल लगे.
-- एक ऐसा वीडियो बनाओ जिसमें हर सेकंड में अलग-अलग रेयर `[thing]` दिखें. वीडियो में तेज़ संगीत हो और टेक्स्ट शामिल करके, हर चीज़ को लेबल किया गया हो.
+- Considere microdetalhes, expressão e tempo para criar uma cena muito rica, detalhada, mas totalmente natural.
+- Seja extremamente detalhado nas descrições de personagens e ambientes.
+  Aplique os princípios de design de figurino aos personagens. Seja muito específico sobre as pessoas, itens e objetos na cena.
+- Inclua muitos detalhes apropriados nos elementos de plano de fundo para tornar a cena realista e natural.
+- Faça um vídeo rápido que mostre um `[thing]` raro diferente a cada segundo, música animada e inclua texto para rotular a coisa.
 
-### वीडियो में मौजूद टेक्स्ट
+### Texto em vídeos
 
-वीडियो में टेक्स्ट शामिल करने के लिए प्रॉम्प्ट दिया जा सकता है. Gemini Omni, टेक्स्ट को इस तरह से रेंडर करेगा कि वह सही और पढ़ने लायक हो. अगर आपके वीडियो में टेक्स्ट अपने-आप जनरेट होता है, तो आपको यह तय करने में मदद मिल सकती है कि टेक्स्ट में क्या लिखा होना चाहिए. भले ही, यह टेक्स्ट बैकग्राउंड में मौजूद एलिमेंट में हो.
+Você pode fazer comandos para incluir texto no seu vídeo, e o Gemini Omni vai renderizar de uma forma correta e legível. Se houver texto natural no seu vídeo, mesmo em elementos de plano de fundo, isso pode ajudar a definir o que ele deve dizer.
 
-- स्क्रीन पर एक बार में एक शब्द: "क्या, आपको, पता, है, कि, Omni, कमाल, का, टेक्स्ट, लिख, सकता, है?" हर शब्द, ऐनिमेशन की अलग-अलग स्टाइल में एक सेकंड के लिए दिखता है. कोई जवाब नहीं दिया गया.
-- सड़क पर एक साइन बोर्ड है, जिस पर लिखा है: "यह इमेज, Omni ने एआई की मदद से जनरेट की है". एक स्टोरफ़्रंट है, जिस पर लिखा है: "All you need AI". एक कार है, जिसके नंबर प्लेट पर लिखा है: "OMN111"
+- Uma palavra na tela por vez: "você, sabia, que, o, Omni, pode, fazer, textos, incríveis?" Cada palavra aparece por 1 segundo com um estilo animado diferente. Sem diálogo.
+- Há uma placa de rua que diz: "Esta é uma geração de IA do Omni", há uma vitrine que diz: "Tudo o que você precisa de IA", há um carro com a placa: "OMN111"
 
-### इमेज की भूमिकाएं सेट करने के लिए, प्रॉम्प्ट में टैग इस्तेमाल करना
+### Usar tags em comandos para definir papéis de imagem
 
-टैग का इस्तेमाल करके, अपलोड किए गए मीडिया को जनरेशन की खास भूमिकाओं से जोड़ा जा सकता है. इससे यह तय किया जा सकता है कि हर इमेज, शुरुआती फ़्रेम है या रेफ़रंस.
+Você pode usar tags para vincular a mídia enviada a papéis de geração específicos. Isso permite especificar se cada imagem é um frame inicial ou uma referência.
 
-- **`<FIRST_FRAME>`**: वीडियो के शुरुआती फ़्रेम के तौर पर इमेज का इस्तेमाल करें. उदाहरण के लिए: `<FIRST_FRAME> a woman is walking`
-- **`<IMAGE_REF_N>`**: इमेज का इस्तेमाल रेफ़रंस के तौर पर करें. उदाहरण के लिए: `in the
-  style of <IMAGE_REF_0> a woman <IMAGE_REF_1> is walking` (पहली इमेज से स्टाइल का रेफ़रंस और दूसरी इमेज से सब्जेक्ट का रेफ़रंस मिलाता है).
-  इमेज रेफ़रंस की शुरुआत 0 से होती है.
+- **`<FIRST_FRAME>`**: use a imagem como o frame inicial do vídeo, por
+  exemplo: `<FIRST_FRAME> a woman is walking`
+- **`<IMAGE_REF_N>`**: use a imagem como referência, por exemplo: `in the
+  style of <IMAGE_REF_0> a woman <IMAGE_REF_1> is walking` (combina a referência de estilo da primeira imagem e a referência de assunto da segunda imagem).
+  As referências de imagem começam em 0.
 
-रेफ़रंस इमेज के साथ एक उदाहरण यहां दिया गया है:
+Confira a seguir um exemplo com imagens de referência:
 
 ```
 [0-3s] A studio fashion sequence. Starting with woman <IMAGE_REF_0>, she is holding <IMAGE_REF_1>
@@ -1094,13 +1100,13 @@ Gemini Omni Flash को वीडियो जनरेट करने के 
 [6-10s] And finally another woman <IMAGE_REF_4> who is holding <IMAGE_REF_5> while walking.
 ```
 
-## आगे क्या करना है
+## A seguir
 
-- [Omni Quickstart Colab](https://colab.sandbox.google.com/github/google-gemini/cookbook/blob/main/quickstarts/Get_started_Omni.ipynb?hl=hi) में एक्सपेरिमेंट करके, Gemini Omni Flash का इस्तेमाल शुरू करें.
-- [प्रॉम्प्ट डिज़ाइन के बारे में जानकारी](https://ai.google.dev/gemini-api/docs/prompting-intro?hl=hi) लेख पढ़कर, और भी बेहतर प्रॉम्प्ट लिखने का तरीका जानें.
+- Comece a usar o Gemini Omni Flash fazendo experimentos no [Omni Quickstart Colab](https://colab.sandbox.google.com/github/google-gemini/cookbook/blob/main/quickstarts/Get_started_Omni.ipynb?hl=pt-br).
+- Aprenda a escrever comandos ainda melhores com nossa [Introdução ao design de comandos](https://ai.google.dev/gemini-api/docs/prompting-intro?hl=pt-br).
 
-जब तक कुछ अलग से न बताया जाए, तब तक इस पेज की सामग्री को [Creative Commons Attribution 4.0 License](https://creativecommons.org/licenses/by/4.0/) के तहत और कोड के नमूनों को [Apache 2.0 License](https://www.apache.org/licenses/LICENSE-2.0) के तहत लाइसेंस मिला है. ज़्यादा जानकारी के लिए, [Google Developers साइट नीतियां](https://developers.google.com/site-policies?hl=hi) देखें. Oracle और/या इससे जुड़ी हुई कंपनियों का, Java एक रजिस्टर किया हुआ ट्रेडमार्क है.
+Exceto em caso de indicação contrária, o conteúdo desta página é licenciado de acordo com a [Licença de atribuição 4.0 do Creative Commons](https://creativecommons.org/licenses/by/4.0/), e as amostras de código são licenciadas de acordo com a [Licença Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). Para mais detalhes, consulte as [políticas do site do Google Developers](https://developers.google.com/site-policies?hl=pt-br). Java é uma marca registrada da Oracle e/ou afiliadas.
 
-आखिरी बार 2026-09-10 (UTC) को अपडेट किया गया.
+Última atualização 2026-09-10 UTC.
 
-[[["समझने में आसान है","easyToUnderstand","thumb-up"],["मेरी समस्या हल हो गई","solvedMyProblem","thumb-up"],["अन्य","otherUp","thumb-up"]],[["वह जानकारी मौजूद नहीं है जो मुझे चाहिए","missingTheInformationINeed","thumb-down"],["बहुत मुश्किल है / बहुत सारे चरण हैं","tooComplicatedTooManySteps","thumb-down"],["पुराना","outOfDate","thumb-down"],["अनुवाद से जुड़ी समस्या","translationIssue","thumb-down"],["सैंपल / कोड से जुड़ी समस्या","samplesCodeIssue","thumb-down"],["अन्य","otherDown","thumb-down"]],["आखिरी बार 2026-09-10 (UTC) को अपडेट किया गया."],[],[]]
+[[["Fácil de entender","easyToUnderstand","thumb-up"],["Meu problema foi resolvido","solvedMyProblem","thumb-up"],["Outro","otherUp","thumb-up"]],[["Não contém as informações de que eu preciso","missingTheInformationINeed","thumb-down"],["Muito complicado / etapas demais","tooComplicatedTooManySteps","thumb-down"],["Desatualizado","outOfDate","thumb-down"],["Problema na tradução","translationIssue","thumb-down"],["Problema com as amostras / o código","samplesCodeIssue","thumb-down"],["Outro","otherDown","thumb-down"]],["Última atualização 2026-09-10 UTC."],[],[]]
