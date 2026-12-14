@@ -1,27 +1,25 @@
 ---
-source_url: https://ai.google.dev/gemini-api/docs/eap/omni/omni?hl=pt-BR
-fetched_at: 2026-12-07T09:13:58.832332+00:00
-title: "Gerar e editar v\u00eddeos com o Gemini Omni Flash 1.1 (Programa de acesso antecipado) \u00a0|\u00a0 Google AI for Developers"
+source_url: https://ai.google.dev/gemini-api/docs/eap/omni/omni?hl=tr
+fetched_at: 2026-12-14T15:02:17.307593+00:00
+title: "Gemini Omni Flash 1.1 ile video \u00fcretme ve d\u00fczenleme (erken eri\u015fim program\u0131) \u00a0|\u00a0 Google AI for Developers"
 ---
 
-![](https://ai.google.dev/_static/images/translated.svg?hl=pt-br)
+![](https://ai.google.dev/_static/images/translated.svg?hl=tr)
 
-O Google usa tecnologia de IA na tradução de conteúdos para seu idioma de preferência. As traduções com IA podem ter erros.
+Google, içerikleri tercih ettiğiniz dile çevirmek için yapay zeka teknolojisini kullanır. Yapay zeka çevirilerinde hata olabilir.
 
-# Gerar e editar vídeos com o Gemini Omni Flash 1.1 (Programa de acesso antecipado)
+# Gemini Omni Flash 1.1 ile video üretme ve düzenleme (erken erişim programı)
 
-O Gemini Omni Flash 1.1 (`gemini-omni-1.1-eap`) é um modelo multimodal de alta performance projetado para geração, edição e controle cinematográfico de vídeos em alta velocidade.
-O Gemini Omni Flash 1.1 substitui completamente as versões anteriores do Gemini Omni Flash, oferecendo qualidade de geração aprimorada, multimodalidade nativa e recursos de edição de vídeo com estado:
+Gemini Omni Flash 1.1 (`gemini-omni-1.1-eap`), yüksek hızlı video oluşturma, düzenleme ve sinematik kontrol için tasarlanmış yüksek performanslı bir çok formatlı modeldir.
+Gemini Omni Flash 1.1, Gemini Omni Flash'in önceki sürümlerinin yerini tamamen alarak gelişmiş üretim kalitesi, doğal çok formatlılık ve durum bilgili video düzenleme özellikleri sunar:
 
-- **Multimodalidade nativa**:processa texto, imagem, áudio e vídeo simultaneamente, oferecendo uma saída mais coesa, consistente e controlável.
-- **Edição conversacional:** ativada pela [API
-  Interactions](https://ai.google.dev/gemini-api/docs/interactions-overview?hl=pt-br), permite refinar
-  e editar seus vídeos de forma iterativa por meio de conversas em linguagem natural. Descreva o que você quer mudar, e o modelo aplica a edição preservando as partes do vídeo que você quer manter.
-- **Conhecimento do mundo**:o Gemini Omni combina uma compreensão da física com o conhecimento do Gemini sobre história, ciência e contexto cultural, preenchendo a lacuna entre o fotorrealismo e a narrativa significativa.
+- **Doğal çok formatlılık:** Metin, resim, ses ve videoyu aynı anda işleyerek daha tutarlı, tutarlı ve kontrol edilebilir bir çıkış sağlar.
+- **Sohbet ederek düzenleme:** [Etkileşimler API](https://ai.google.dev/gemini-api/docs/interactions-overview?hl=tr) ile etkinleştirilen bu özellik, doğal dil sohbeti aracılığıyla videolarınızı yinelemeli olarak iyileştirmenize ve düzenlemenize olanak tanır. Değiştirmek istediğiniz şeyi açıklayın. Model, düzenlemeyi uygularken videonun korumak istediğiniz kısımlarını da korur.
+- **Dünya bilgisi:** Gemini Omni, fizik anlayışını Gemini'ın tarih, bilim ve kültürel bağlam bilgisiyle birleştirerek fotorealizmden anlamlı hikaye anlatımına geçişi sağlar.
 
-## Geração de texto para vídeo
+## Metinden video üretme
 
-Gere um vídeo com base em um comando de texto. O modelo gera um vídeo com áudio com base na sua descrição de texto. Escreva comandos com detalhes como descrição da cena, movimento da câmera, iluminação e clima para melhores resultados.
+Metin isteminden video oluşturma Model, metin açıklamanıza göre sesli bir video oluşturur. En iyi sonuçları almak için sahne açıklaması, kamera hareketi, ışıklandırma ve atmosfer gibi ayrıntıları içeren istemler yazın.
 
 ### Python
 
@@ -67,12 +65,12 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
 }'
 ```
 
-### Esquema de resposta REST
+### REST yanıt şeması
 
-O campo de conveniência `interaction.output_video` é **somente do SDK**.
-Receba a saída de vídeo da matriz `steps` ao usar a API REST diretamente.
+Kolaylık alanı `interaction.output_video` **yalnızca SDK**'dır.
+REST API'yi doğrudan kullanırken `steps` dizisinden video çıkışını alın.
 
-**Estrutura JSON REST bruta:**
+**Ham REST JSON yapısı:**
 
 ```
 {
@@ -97,9 +95,9 @@ Receba a saída de vídeo da matriz `steps` ao usar a API REST diretamente.
 }
 ```
 
-### Controlar a proporção
+### En-boy oranını kontrol etme
 
-Defina `aspect_ratio` como `"9:16"` para criar vídeos no modo retrato. A paisagem (`16:9`) é o padrão.
+Dikey videolar oluşturmak için `aspect_ratio` simgesini `"9:16"` olarak ayarlayın. Varsayılan olarak yatay (`16:9`) kullanılır.
 
 ### Python
 
@@ -157,11 +155,11 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
 }'
 ```
 
-### Controles de resolução
+### Çözünürlük kontrolleri
 
-#### Modo rascunho de 360p
+#### 360p taslak modu
 
-Use `resolution: "360p"` em `response_format` para gerar clipes de visualização leves aproximadamente duas vezes mais rápido com consumo reduzido de tokens.
+`resolution: "360p"`'ı `response_format`'da kullanarak yaklaşık 2 kat daha hızlı ve daha az jeton tüketimiyle hafif önizleme klipleri oluşturun.
 
 ### Python
 
@@ -210,9 +208,9 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
   }'
 ```
 
-#### Alta resolução (1080p e 4K)
+#### Yüksek çözünürlük (1080p ve 4K)
 
-Defina `resolution` como `"1080p"` ou `"4k"` em `response_format` para gerar vídeos nítidos de alta resolução.
+Net ve yüksek çözünürlüklü videolar oluşturmak için `response_format`'de `resolution`'ı `"1080p"` veya `"4k"` olarak ayarlayın.
 
 ### Python
 
@@ -261,15 +259,15 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
   }'
 ```
 
-## Geração de vídeo a partir de imagens
+## Görüntüden video üretme
 
-Você pode fornecer imagens de referência com seu comando de texto. Dependendo do comando, o modelo vai decidir como usar a imagem, vida a fotos de produtos, ilustrações ou fotografias.
+Metin isteminizle birlikte referans görseller sağlayabilirsiniz. İsteminizin içeriğine bağlı olarak model, ürün çekimlerini, çizimleri veya fotoğrafları hayata geçirerek görüntüyü nasıl kullanacağına karar verir.
 
-O exemplo a seguir mostra como usar uma imagem de referência de um desenho de um peixe pulando da água:
+Aşağıdaki örnekte, sudan çıkan bir balık çiziminin referans görselinin nasıl kullanılacağı gösterilmektedir:
 
-![Desenho de um peixe pulando da água](https://ai.google.dev/static/gemini-api/docs/images/fish-jumping-inputimage.png?hl=pt-br)
+![Sudan zıplayan balık çizimi](https://ai.google.dev/static/gemini-api/docs/images/fish-jumping-inputimage.png?hl=tr)
 
-Com o seguinte comando:
+Aşağıdaki istemle:
 
 ```
 turn this into realistic footage, using the drawing only as a guide for movement, do not show the drawing in the final video
@@ -328,10 +326,10 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
 }'
 ```
 
-### Referência de assunto
+### Konu referansı
 
-Você pode gerar um vídeo incorporando assuntos específicos fornecidos como imagens de referência.
-Por exemplo, o código a seguir mostra como fornecer duas imagens de um gato e um fio para gerar um vídeo do gato brincando com o fio.
+Referans resim olarak sağlanan belirli konuları içeren bir video oluşturabilirsiniz.
+Örneğin, aşağıdaki kodda, kedinin iple oynadığı bir video oluşturmak için kedi ve ipin 2 resminin nasıl sağlanacağı gösterilmektedir.
 
 ### Python
 
@@ -389,17 +387,17 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
 }'
 ```
 
-### Parâmetro de tarefas
+### Görev parametresi
 
-Você pode definir o parâmetro `task` em `video_config` em `generation_config` para definir explicitamente a tarefa de geração. Se não estiver definido, o modelo vai determinar automaticamente o modo apropriado com base no comando e na mídia de entrada.
+Üretim görevini açıkça tanımlamak için isteğe bağlı olarak `task` parametresini `generation_config` altındaki `video_config` bölümünde ayarlayabilirsiniz. Ayarlanmamışsa model, isteme ve giriş medyasına göre uygun modu otomatik olarak belirler.
 
-Os valores `task` aceitos incluem:
+Desteklenen `task` değerleri şunlardır:
 
-- `text_to_video`: gera vídeo apenas com base em um comando de texto.
-- `image_to_video`: gera vídeo com base em uma ou duas imagens de origem (frame inicial e frame final opcional).
-- `reference_to_video`: gera vídeo usando a mídia fornecida como referência.
-- `edit`: modifica um vídeo atual.
-- `extend`: estende um clipe de vídeo atual.
+- `text_to_video`: Yalnızca metin isteminden video oluşturur.
+- `image_to_video`: Bir veya iki kaynak resimden (başlangıç karesi ve isteğe bağlı bitiş karesi) video oluşturur.
+- `reference_to_video`: Sağlanan medyayı referans olarak kullanarak video oluşturur.
+- `edit`: Mevcut bir videoyu değiştirir.
+- `extend`: Mevcut bir video klibi uzatır.
 
 ### Python
 
@@ -476,11 +474,11 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
   }'
 ```
 
-### Interpolação de frames-chave
+### Animasyon karesi interpolasyonu
 
-Gere vídeos contínuos que fazem a transição suave entre um frame inicial e um frame final. Isso é ideal para órbitas de câmera, efeitos de zoom, progressões de lapso de tempo e clipes de looping contínuos.
+Başlangıç karesi ile bitiş karesi arasında sorunsuz geçiş yapan sürekli videolar oluşturun. Bu özellik, kamera yörüngeleri, yakınlaştırma efektleri, hızlandırılmış çekim ilerlemeleri ve kusursuz döngü klipleri için idealdir.
 
-Forneça as duas imagens na matriz de entrada com uma descrição do movimento desejado:
+Giriş dizisinde her iki resmi de istediğiniz hareketin açıklamasıyla birlikte sağlayın:
 
 ### Python
 
@@ -567,11 +565,11 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
   }'
 ```
 
-## Edição de vídeo com estado
+## Durumlu video düzenleme
 
-Gere um vídeo e edite-o de forma iterativa usando comandos de acompanhamento. Cada turno se baseia no resultado anterior. O modelo lembra o contexto do vídeo, aplicando as mudanças e preservando os elementos que você não mencionou. Use `previous_interaction_id` para acompanhar o histórico de conversas e o estado do vídeo gerado sem fazer o upload do vídeo anterior.
+Video oluşturun ve takip istemlerini kullanarak videoyu yinelemeli olarak düzenleyin. Her dönüş, önceki sonucun üzerine kurulur. Model, video bağlamını hatırlar ve değişikliklerinizi uygularken bahsetmediğiniz öğeleri korur. Önceki videoyu yeniden yüklemeden sohbet geçmişini ve oluşturulan video durumunu izlemek için `previous_interaction_id` simgesini kullanın.
 
-O exemplo a seguir demonstra como gerar um primeiro vídeo e editá-lo:
+Aşağıdaki örnekte, ilk videonun nasıl oluşturulacağı ve düzenleneceği gösterilmektedir:
 
 ### Python
 
@@ -631,18 +629,17 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
 }'
 ```
 
-Exemplo de um vídeo inicial:
+İlk video örneği:
 
-Exemplo de um vídeo editado:
+Düzenlenmiş video örneği:
 
-Cada turno na conversa produz um novo vídeo. O modelo entende o contexto de turnos anteriores, permitindo que você faça mudanças incrementais, como ajustar a iluminação e trocar planos de fundo, sem descrever novamente toda a cena.
+Sohbetteki her dönüş yeni bir video oluşturur. Model, önceki dönüşlerdeki bağlamı anlar. Bu sayede, sahnenin tamamını yeniden tanımlamadan ışığı ayarlama ve arka planları değiştirme gibi artımlı değişiklikler yapabilirsiniz.
 
-### Editar seus próprios vídeos
+### Kendi videolarınızı düzenleme
 
-Faça upload dos seus vídeos usando a [API Files](https://ai.google.dev/gemini-api/docs/files?hl=pt-br) para editá-los
-com o Gemini Omni Flash 1.1.
+Videolarınızı [Files API](https://ai.google.dev/gemini-api/docs/files?hl=tr)'yi kullanarak yükleyip Gemini Omni Flash 1.1 ile düzenleyin.
 
-O exemplo a seguir mostra como editar o vídeo original:
+Aşağıdaki örnekte, orijinal videonun nasıl düzenleneceği gösterilmektedir:
 
 ### Python
 
@@ -735,11 +732,11 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
   }'
 ```
 
-Exemplo de um vídeo editado:
+Düzenlenmiş video örneği:
 
-## Extensão de cena
+## Sahne uzatma
 
-Estenda os clipes de vídeo atuais usando o contexto anterior. O Gemini Omni Flash 1.1 analisa o movimento anterior e a composição da cena para manter a continuidade, a identidade do personagem e a iluminação ambiental em todo o plano estendido.
+Önceki bağlamı kullanarak mevcut video klipleri uzatın. Gemini Omni Flash 1.1, uzun çekim boyunca sürekliliği, karakter kimliğini ve ortam ışıklandırmasını korumak için önceki hareketi ve sahne kompozisyonunu analiz eder.
 
 ### Python
 
@@ -811,11 +808,10 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
   }'
 ```
 
-## Como extrair vídeos com um URI
+## URI ile video alma
 
-Use o parâmetro `delivery="uri"` em
-`response_format` para extrair vídeos gerados maiores que 4 MB.
-Isso retorna um URI hospedado pelo Google que você pode consultar até que o vídeo esteja `ACTIVE` antes de fazer o download.
+Oluşturulan 4 MB'tan büyük videoları almak için `delivery="uri"` parametresini `response_format` içinde kullanın.
+Bu işlem, indirmeden önce video `ACTIVE` olana kadar yoklayabileceğiniz Google tarafından barındırılan bir URI döndürür.
 
 ### Python
 
@@ -930,7 +926,7 @@ curl -L -X GET "https://generativelanguage.googleapis.com/v1beta/files/$FILE_ID:
 echo "Done! Video saved to output.mp4"
 ```
 
-**Estrutura JSON REST bruta (URI):**
+**Ham REST JSON yapısı (URI):**
 
 ```
 {
@@ -955,109 +951,107 @@ echo "Done! Video saved to output.mp4"
 }
 ```
 
-## Práticas recomendadas
+## En İyi Uygulamalar
 
-- **Usar a entrega de URI para vídeos grandes:** para vídeos maiores que 4 MB (>720p
-  quando disponível), use `delivery="uri"` em `response_format` para evitar limites de tamanho do payload.
-- **Performance otimizada**:defina `background=false`, `store=false` e `stream=false` para uma geração unária síncrona mais rápida. Observação: a definição de `store=false` significa que o vídeo gerado não poderá ser editado em turnos subsequentes usando o `previous_interaction_id`.
-- **Precisão do comando**:consulte a seção de [orientações sobre comandos](#prompt-guide) para
-  mais detalhes.
+- **Büyük videolar için URI teslimini kullanın:** 4 MB'tan büyük videolar için (varsa >720p) yük boyutu sınırlarını aşmamak amacıyla `response_format` içinde `delivery="uri"` kullanın.
+- **Optimize edilmiş performans:** Daha hızlı ve senkron tekli oluşturma için `background=false`, `store=false` ve `stream=false` değerlerini ayarlayın. `store=false` ayarının, oluşturulan videonun sonraki dönüşlerde `previous_interaction_id` kullanılarak düzenlenemeyeceği anlamına geldiğini unutmayın.
+- **İstem hassasiyeti:** Ayrıntılar için [istem rehberliği](#prompt-guide) bölümüne bakın.
 
-## Limitações
+## Sınırlamalar
 
-- O upload e a edição de imagens que contenham menores de idade não são aceitos no Espaço Econômico Europeu, na Suíça e no Reino Unido.
-- O upload e a edição de imagens que contenham determinadas pessoas reconhecíveis não são aceitos.
-- A edição de vídeos enviados não está disponível para usuários no Espaço Econômico Europeu (EEE), na Suíça e no Reino Unido. No entanto, a edição de vídeos gerados pelo modelo é aceita.
-- O upload de referências de áudio não é aceito na versão atual da API.
-- As referências de vídeo com duração de até 3 segundos são aceitas pelo esquema da API, mas não são processadas corretamente pelo modelo no momento.
-- Não há suporte para referências ou raciocínio em vários vídeos. Tentar comandos de vários vídeos pode resultar em desempenho degradado do modelo ou saídas inesperadas.
-- A extensão e a interpolação de vídeo (geração de vídeo entre um primeiro e um último frame) não são aceitas.
-- A edição de voz não é aceita.
-- A capacidade de processamento provisionada não é aceita.
-- Instruções do sistema, temperatura, `top_p`, sequências de parada e comandos negativos não são aceitos. Você pode colocar seus negativos no comando normal, por exemplo, "Não faça X".
-- O uso de vídeos do YouTube como fonte de mídia não é aceito.
+- Küçüklerin yer aldığı resimleri yükleme ve düzenleme özelliği Avrupa Ekonomik Alanı, İsviçre ve Birleşik Krallık'ta desteklenmez.
+- Tanınabilir kişilerin yer aldığı resimlerin yüklenmesi ve düzenlenmesi desteklenmez.
+- Yüklenen videoları düzenleme özelliği şu anda Avrupa Ekonomik Alanı (AEA), İsviçre ve Birleşik Krallık'taki kullanıcılar tarafından kullanılamamaktadır (model tarafından oluşturulan videoların düzenlenmesi desteklenir).
+- Ses referanslarının yüklenmesi, API'nin mevcut sürümünde desteklenmemektedir.
+- API şeması, 3 saniyeye kadar olan video referanslarını kabul eder ancak şu anda model tarafından doğru şekilde işlenmez.
+- Birden fazla videoda referans verme veya akıl yürütme desteklenmez. Çok videolu istem denemek, model performansının düşmesine veya beklenmedik çıktılara neden olabilir.
+- Video uzantısı ve video ara karesi (ilk ve son kare arasında video oluşturma) desteklenmez.
+- Sesle düzenleme desteklenmez.
+- Sağlanan işleme hızı desteklenmez.
+- Sistem talimatları, sıcaklık, `top_p`, durdurma dizileri ve olumsuz istemler desteklenmez (olumsuz istemlerinizi normal isteme ekleyebilirsiniz: ör. "X yapma").
+- Medya kaynağı olarak YouTube videolarının kullanılması desteklenmez.
 
-## Detalhes técnicos
+## Teknik ayrıntılar
 
-- Todos os vídeos gerados incluem marcas-d'água do SynthID, que são invisíveis para os espectadores, mas podem ser detectadas programaticamente para verificação de procedência.
-- Os tempos de geração de vídeo variam com base na duração, resolução e carga atual da API. Vídeos mais longos e de maior resolução levam mais tempo para serem gerados.
-- Os filtros de segurança de conteúdo são aplicados aos comandos de entrada e ao vídeo gerado (e dependem da sua região). Os comandos que violam as políticas de uso serão bloqueados.
-- O inglês (EN) é totalmente aceito, mas outros idiomas não foram avaliados. Portanto, eles podem funcionar, mas os resultados podem variar.
+- Üretilen tüm videolarda, izleyiciler tarafından görünmeyen ancak kaynağın doğrulanması için programatik olarak algılanabilen SynthID filigranı bulunur.
+- Video oluşturma süreleri; süreye, çözünürlüğe ve mevcut API yüküne göre değişir. Daha uzun ve daha yüksek çözünürlüklü videoların oluşturulması daha uzun sürer.
+- İçerik güvenliği filtreleri hem giriş istemlerine hem de oluşturulan videoya uygulanır (ve bölgenize bağlıdır). Kullanım politikalarını ihlal eden istemler engellenir.
+- İngilizce (EN) tam olarak desteklenir ancak diğer diller değerlendirilmediğinden çalışabilir ancak sonuçlar değişebilir.
 
-## Guia de comandos do Gemini Omni Flash
+## Gemini Omni Flash istem rehberi
 
-Esta seção contém dicas e exemplos de como usar o Gemini Omni Flash de forma eficaz.
+Bu bölümde, Gemini Omni Flash'e etkili istemler yazmayla ilgili ipuçları ve örnekler yer almaktadır.
 
-### Cena única
+### Tek sahne
 
-Por padrão, o Omni Flash tenta criar um vídeo com alguns planos diferentes.
-Ele tenta criar uma narrativa interessante com base no comando.
+Omni Flash, varsayılan olarak birkaç farklı çekimden oluşan bir video oluşturmaya çalışır.
+İstemden yola çıkarak ilgi çekici bir anlatı oluşturmaya çalışır.
 
-Se você precisar que o vídeo de saída contenha uma única cena, faça o comando:
+Çıkış videosunun tek bir sahne içermesini istiyorsanız bunu isteminizde belirtmeniz gerekir:
 
-- Em uma única cena ininterrupta
-- Em um único plano contínuo
-- Sem cortes de cena
+- Tek bir kesintisiz sahnede
+- Tek kesintisiz çekimde
+- Sahne kesintisi yok
 
-Exemplo:
+Örneğin:
 
 ```
 Continuous, unbroken handheld shot of a fluffy tabby cat sitting on a sunny windowsill, looking out into a leafy garden. The cat's tail twitches slowly, and its ears rotate slightly toward ambient noises. Sunbeams illuminate dust motes in the air. Sound design: Gentle breeze, distant bird chirps. No dialogue.
 ```
 
-### Remover elementos indesejados
+### İstenmeyen öğeleri kaldırma
 
-Se o vídeo gerado contiver coisas que você não quer, inclua comandos negativos simples para evitá-las:
+Oluşturulan videoda istemediğiniz şeyler varsa bunları önlemek için basit olumsuz istemler ekleyin:
 
-- Sem diálogo
-- Sem ornamentos
-- Sem efeitos sonoros extras
+- Diyalog yok
+- Süsleme yok
+- Ek ses efektleri yok
 
-### Comandos para edição
+### Düzenleme istemleri
 
-Comandos simples funcionam melhor para edição de vídeo. Comandos excessivamente descritivos podem levar a mudanças não intencionais.
+Video düzenleme için en iyi sonucu basit istemler verir. Aşırı açıklayıcı istemler, istenmeyen değişikliklere yol açabilir.
 
-Confira outros exemplos de comandos de edição simples:
+Aşağıda, basit düzenleme istemlerine dair daha fazla örnek verilmiştir:
 
-- Transforme este vídeo em anime
-- Coloque um chapéu elegante nessa pessoa
-- Mude a iluminação para ser mais dramática
-- Mude o texto na placa para "Omni Flash"
+- Bu videoyu animeye dönüştür
+- Bu kişiye şık bir şapka tak
+- Işıklandırmayı daha dramatik hale getirme
+- Tabeladaki metni "Omni Flash" olarak değiştirin.
 
-Ao editar um aspecto específico do vídeo, inclua `"Keep everything else the same"` para manter a consistência visual.
+Videonun belirli bir yönünü düzenlerken görsel tutarlılığı korumak için `"Keep everything else the same"` simgesini ekleyin.
 
-Confira alguns exemplos de como aplicar essa técnica:
+Bu tekniğin nasıl uygulanacağını gösteren bazı örnekleri aşağıda bulabilirsiniz:
 
-- **O que evitar:** `In the video of the man sitting on the sofa, please add a small
+- **Kaçınılması gerekenler:** `In the video of the man sitting on the sofa, please add a small
   black cat that runs from the right side of the screen, jumps onto his lap,
   and then he starts to stroke its head while looking down.`
-  - **Simplifica** `Add a cat that jumps onto his lap, he begins to pet it.
+  - **Basitleştirin:** `Add a cat that jumps onto his lap, he begins to pet it.
     Keep everything else the same.`
-- **O que evitar** `Please remove the cell phone that the person is holding in
+- **Kaçınılması gerekenler:** `Please remove the cell phone that the person is holding in
   their hand and fill in the background so it looks like they are just holding
   their hand empty.`
-  - **Simplifica** `Make the phone invisible. Keep everything else the
+  - **Basitleştirin:** `Make the phone invisible. Keep everything else the
     same.`
 
-### Comandos de áudio
+### Ses istemi
 
-Por padrão, o modelo tenta gerar uma faixa de áudio apropriada para um vídeo. Isso nem sempre é o que você quer. Você pode usar o comando para descrever o tipo de áudio que quer. Isso é especialmente importante se você quiser música no seu vídeo:
+Model, varsayılan olarak bir video için uygun bir ses parçası oluşturmaya çalışır. Bu durum her zaman istediğiniz gibi olmayabilir. İsteminizi kullanarak istediğiniz ses türünü açıklayabilirsiniz. Bu durum, özellikle videonuzda müzik kullanmak istiyorsanız önemlidir:
 
-- Inclua música de fundo calma
-- O vídeo tem uma batida techno de alta energia
-- O áudio é uma transmissão de rádio baixa e metálica no plano de fundo, tocando uma música
+- Sakinleştirici arka plan müziği ekleyin
+- Videoda yüksek enerjili bir tekno ritmi var.
+- Arka planda, şarkı çalan düşük kaliteli bir radyo yayını duyuluyor.
 
-### Marcação de tempo de eventos
+### Zamanlama etkinlikleri
 
-Você pode fazer comandos para que as coisas aconteçam em momentos específicos do vídeo. Não é necessária uma sintaxe precisa, e você pode usar linguagem natural. Isso é especialmente útil para criar seus próprios cortes de cena, ritmo ou sequências rápidas.
-Confira os exemplos a seguir:
+Videoda belirli zamanlarda gerçekleşmesini istediğiniz olayları istemek için doğal dil kullanabilirsiniz. Bu özellik, özellikle kendi sahne kesimlerinizi, ritminizi veya hızlı çekim dizilerinizi oluştururken kullanışlıdır.
+Örnekler için aşağıdakilere bakın:
 
-- Após 3 segundos, uma mulher entra na cena.
-- Aos 5 segundos, o refrão começa no áudio de fundo.
-- A cada 2 segundos, corte para um novo frame.
-- Em uma sequência rápida, a cada meio segundo (12 frames a 24 fps), mude a cena para um novo local.
+- 3 saniye sonra bir kadın sahneye giriyor.
+- 5. saniyede arka plan sesinde koro başlıyor.
+- Her 2 saniyede bir yeni kareye geçiş yapın.
+- Hızlı çekim dizisinde, her yarım saniyede (24 kare/sn hızında 12 kare) sahneyi yeni bir konuma değiştirin.
 
-Você também pode usar uma sintaxe de código de tempo:
+Ayrıca bir zaman kodu söz dizimi de kullanabilirsiniz:
 
 ```
 [0-3s] A person is walking
@@ -1065,34 +1059,34 @@ Você também pode usar uma sintaxe de código de tempo:
 [6-10s] They start running
 ```
 
-### Metacomandos
+### Meta istem
 
-Você pode pedir ao Gemini Omni Flash para prestar atenção às qualidades ou princípios gerais da geração de vídeo:
+Gemini Omni Flash'ten video oluşturmayla ilgili genel niteliklere veya ilkelere dikkat etmesini isteyebilirsiniz:
 
-- Considere microdetalhes, expressão e tempo para criar uma cena muito rica, detalhada, mas totalmente natural.
-- Seja extremamente detalhado nas descrições de personagens e ambientes.
-  Aplique os princípios de design de figurino aos personagens. Seja muito específico sobre as pessoas, itens e objetos na cena.
-- Inclua muitos detalhes apropriados nos elementos de plano de fundo para tornar a cena realista e natural.
-- Faça um vídeo rápido que mostre um `[thing]` raro diferente a cada segundo, música animada e inclua texto para rotular a coisa.
+- Çok zengin ve ayrıntılı ancak tamamen doğal bir sahne oluşturmak için mikro ayrıntıları, ifadeyi ve zamanlamayı göz önünde bulundurun.
+- Karakter ve ortam açıklamalarınızda son derece ayrıntılı olun.
+  Karakterlere kostüm tasarım ilkelerini uygulayın. Sahnedeki kişiler, öğeler ve nesneler hakkında çok net olun.
+- Sahnenin gerçekçi ve doğal görünmesi için arka plan öğelerine uygun ayrıntılar ekleyin.
+- Her saniyede farklı bir nadir `[thing]` gösteren, hızlı tempolu müzik içeren ve öğeleri etiketlemek için metin eklenmiş bir video oluştur.
 
-### Texto em vídeos
+### Videolardaki metinler
 
-Você pode fazer comandos para incluir texto no seu vídeo, e o Gemini Omni vai renderizar de uma forma correta e legível. Se houver texto natural no seu vídeo, mesmo em elementos de plano de fundo, isso pode ajudar a definir o que ele deve dizer.
+Videonuzda metin olmasını isteyebilirsiniz. Gemini Omni, metni doğru ve okunabilir şekilde oluşturur. Videonuzda arka plan öğelerinde bile doğal olarak oluşan metinler varsa ne söylemesi gerektiğini tanımlamak faydalı olabilir.
 
-- Uma palavra na tela por vez: "você, sabia, que, o, Omni, pode, fazer, textos, incríveis?" Cada palavra aparece por 1 segundo com um estilo animado diferente. Sem diálogo.
-- Há uma placa de rua que diz: "Esta é uma geração de IA do Omni", há uma vitrine que diz: "Tudo o que você precisa de IA", há um carro com a placa: "OMN111"
+- Ekranda tek seferde bir kelime: "did, you, know, that, Omni, can, do,
+  awesome, text?" ("Omni'nin, harika, metinler, oluşturabildiğini, biliyor, muydunuz?") Her kelime, farklı bir animasyon stiliyle 1 saniye boyunca görünür. Diyalog yok.
+- "Bu, Omni tarafından üretilen bir yapay zeka görüntüsüdür" yazan bir sokak tabelası, "İhtiyacınız olan tüm yapay zeka" yazan bir vitrin ve "OMN111" plakalı bir araba var.
 
-### Usar tags em comandos para definir papéis de imagem
+### İstemlerde etiket kullanarak resim rollerini ayarlama
 
-Você pode usar tags para vincular a mídia enviada a papéis de geração específicos. Isso permite especificar se cada imagem é um frame inicial ou uma referência.
+Yüklenen medyaları belirli üretim rollerine bağlamak için etiketleri kullanabilirsiniz. Bu sayede, her resmin başlangıç karesi mi yoksa referans mı olduğunu belirtebilirsiniz.
 
-- **`<FIRST_FRAME>`**: use a imagem como o frame inicial do vídeo, por
-  exemplo: `<FIRST_FRAME> a woman is walking`
-- **`<IMAGE_REF_N>`**: use a imagem como referência, por exemplo: `in the
-  style of <IMAGE_REF_0> a woman <IMAGE_REF_1> is walking` (combina a referência de estilo da primeira imagem e a referência de assunto da segunda imagem).
-  As referências de imagem começam em 0.
+- **`<FIRST_FRAME>`**: Resmi videonun başlangıç karesi olarak kullanın. Örneğin: `<FIRST_FRAME> a woman is walking`
+- **`<IMAGE_REF_N>`**: Resmi referans olarak kullanın. Örneğin: `in the
+  style of <IMAGE_REF_0> a woman <IMAGE_REF_1> is walking` (ilk resimdeki stil referansını ve ikinci resimdeki özne referansını birleştirir).
+  Resim referansları 0'dan başlar.
 
-Confira a seguir um exemplo com imagens de referência:
+Aşağıda, referans resimlerin yer aldığı bir örnek verilmiştir:
 
 ```
 [0-3s] A studio fashion sequence. Starting with woman <IMAGE_REF_0>, she is holding <IMAGE_REF_1>
@@ -1100,13 +1094,13 @@ Confira a seguir um exemplo com imagens de referência:
 [6-10s] And finally another woman <IMAGE_REF_4> who is holding <IMAGE_REF_5> while walking.
 ```
 
-## A seguir
+## Sırada ne var?
 
-- Comece a usar o Gemini Omni Flash fazendo experimentos no [Omni Quickstart Colab](https://colab.sandbox.google.com/github/google-gemini/cookbook/blob/main/quickstarts/Get_started_Omni.ipynb?hl=pt-br).
-- Aprenda a escrever comandos ainda melhores com nossa [Introdução ao design de comandos](https://ai.google.dev/gemini-api/docs/prompting-intro?hl=pt-br).
+- [Omni Quickstart Colab](https://colab.sandbox.google.com/github/google-gemini/cookbook/blob/main/quickstarts/Get_started_Omni.ipynb?hl=tr)'de denemeler yaparak Gemini Omni Flash'i kullanmaya başlayın.
+- [İstem tasarımına giriş](https://ai.google.dev/gemini-api/docs/prompting-intro?hl=tr) başlıklı makalemizden yararlanarak daha iyi istemler yazmayı öğrenin.
 
-Exceto em caso de indicação contrária, o conteúdo desta página é licenciado de acordo com a [Licença de atribuição 4.0 do Creative Commons](https://creativecommons.org/licenses/by/4.0/), e as amostras de código são licenciadas de acordo com a [Licença Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). Para mais detalhes, consulte as [políticas do site do Google Developers](https://developers.google.com/site-policies?hl=pt-br). Java é uma marca registrada da Oracle e/ou afiliadas.
+Aksi belirtilmediği sürece bu sayfanın içeriği [Creative Commons Atıf 4.0 Lisansı](https://creativecommons.org/licenses/by/4.0/) altında ve kod örnekleri [Apache 2.0 Lisansı](https://www.apache.org/licenses/LICENSE-2.0) altında lisanslanmıştır. Ayrıntılı bilgi için [Google Developers Site Politikaları](https://developers.google.com/site-policies?hl=tr)'na göz atın. Java, Oracle ve/veya satış ortaklarının tescilli ticari markasıdır.
 
-Última atualização 2026-09-10 UTC.
+Son güncelleme tarihi: 2026-09-10 UTC.
 
-[[["Fácil de entender","easyToUnderstand","thumb-up"],["Meu problema foi resolvido","solvedMyProblem","thumb-up"],["Outro","otherUp","thumb-up"]],[["Não contém as informações de que eu preciso","missingTheInformationINeed","thumb-down"],["Muito complicado / etapas demais","tooComplicatedTooManySteps","thumb-down"],["Desatualizado","outOfDate","thumb-down"],["Problema na tradução","translationIssue","thumb-down"],["Problema com as amostras / o código","samplesCodeIssue","thumb-down"],["Outro","otherDown","thumb-down"]],["Última atualização 2026-09-10 UTC."],[],[]]
+[[["Anlaması kolay","easyToUnderstand","thumb-up"],["Sorunumu çözdü","solvedMyProblem","thumb-up"],["Diğer","otherUp","thumb-up"]],[["İhtiyacım olan bilgiler yok","missingTheInformationINeed","thumb-down"],["Çok karmaşık / çok fazla adım var","tooComplicatedTooManySteps","thumb-down"],["Güncel değil","outOfDate","thumb-down"],["Çeviri sorunu","translationIssue","thumb-down"],["Örnek veya kod sorunu","samplesCodeIssue","thumb-down"],["Diğer","otherDown","thumb-down"]],["Son güncelleme tarihi: 2026-09-10 UTC."],[],[]]
