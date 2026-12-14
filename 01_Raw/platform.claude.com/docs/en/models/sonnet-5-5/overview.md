@@ -1,6 +1,6 @@
 ---
 source_url: https://platform.claude.com/docs/en/models/sonnet-5-5/overview
-fetched_at: 2026-12-07T09:14:05.506927+00:00
+fetched_at: 2026-12-14T15:01:55.570790+00:00
 fetch_method: mintlify_md
 ---
 
@@ -22,7 +22,7 @@ Context window: 1M tokens · Max output: 128K tokens · Input pricing: $2 / MTok
 
 ## Overview
 
-Claude Sonnet 5.5 offers the best combination of speed and intelligence. It’s built for everyday coding, agent, and enterprise workloads, such as code generation, data analysis, content creation, visual understanding, and agentic tool use.
+Claude Sonnet 5.5 is built for well-scoped coding, agent, and enterprise workloads. Examples include bug fixes, targeted code generation, data analysis, content creation, visual understanding, and agentic tool use.
 
 ## How it compares
 
