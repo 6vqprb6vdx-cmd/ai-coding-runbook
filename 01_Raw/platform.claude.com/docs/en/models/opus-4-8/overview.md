@@ -1,6 +1,6 @@
 ---
 source_url: https://platform.claude.com/docs/en/models/opus-4-8/overview
-fetched_at: 2026-12-07T09:14:05.689436+00:00
+fetched_at: 2026-12-21T06:39:24.544465+00:00
 fetch_method: mintlify_md
 ---
 
@@ -96,7 +96,7 @@ Context window: 1M tokens · Max output: 128K tokens · Input pricing: $5 / MTok
   </Card>
 
   <Card title="Prompting Claude Opus 4.8" icon="lightbulb" href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-4-8">
-    Model-specific prompting guidance.
+    Behavioral differences and prompting patterns specific to Claude Opus 4.8.
   </Card>
 </CardGroup>
 

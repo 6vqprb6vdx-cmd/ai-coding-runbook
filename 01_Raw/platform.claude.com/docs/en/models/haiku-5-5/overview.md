@@ -1,6 +1,6 @@
 ---
 source_url: https://platform.claude.com/docs/en/models/haiku-5-5/overview
-fetched_at: 2026-12-07T09:14:05.555280+00:00
+fetched_at: 2026-12-21T06:39:24.282233+00:00
 fetch_method: mintlify_md
 ---
 
@@ -114,7 +114,7 @@ For code changes, see the [migration guide](https://platform.claude.com/docs/en/
     Choose a model and effort level, shape prompts, and stream output for faster responses.
   </Card>
 
-  <Card title="Adaptive thinking" icon="brain" href="https://platform.claude.com/docs/en/build-with-claude/thinking">
+  <Card title="Adaptive thinking" icon="brain" href="https://platform.claude.com/docs/en/build-with-claude/thinking/adaptive">
     Claude Haiku 5.5 determines when and how much to think. Steer depth with `effort`.
   </Card>
 
