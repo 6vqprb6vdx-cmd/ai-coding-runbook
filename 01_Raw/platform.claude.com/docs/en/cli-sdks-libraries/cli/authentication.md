@@ -1,6 +1,6 @@
 ---
 source_url: https://platform.claude.com/docs/en/cli-sdks-libraries/cli/authentication
-fetched_at: 2026-12-14T15:01:56.683009+00:00
+fetched_at: 2026-12-28T07:36:38.095057+00:00
 fetch_method: mintlify_md
 ---
 
@@ -124,7 +124,7 @@ If you use a [personal or service account key](https://platform.claude.com/docs/
 ```bash CLI
 ant messages create \
   --workspace-id wrkspc_01... \
-  --model claude-opus-5-5 \
+  --model claude-opus-5-6 \
   --max-tokens 1024 \
   --message '{role: user, content: "Hello, Claude"}'
 ```

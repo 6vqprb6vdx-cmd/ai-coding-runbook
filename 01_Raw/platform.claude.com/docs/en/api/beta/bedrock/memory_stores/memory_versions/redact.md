@@ -1,6 +1,6 @@
 ---
 source_url: https://platform.claude.com/docs/en/api/beta/bedrock/memory_stores/memory_versions/redact
-fetched_at: 2026-12-21T06:39:39.082372+00:00
+fetched_at: 2026-12-28T07:36:58.835236+00:00
 fetch_method: mintlify_md
 ---
 
@@ -146,6 +146,10 @@ Redact a Memory Version
   - `"mcp-client-2026-11-21"`
 
   - `"platform-efs-attestation-2026-11-05"`
+
+  - `"resumption-2026-10-08"`
+
+  - `"thinking-display-titles-2026-12-01"`
 
   - `"user-profiles-billing-2026-10-01"`
 

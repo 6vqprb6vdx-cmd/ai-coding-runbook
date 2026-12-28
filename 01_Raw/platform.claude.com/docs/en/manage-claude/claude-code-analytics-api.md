@@ -1,6 +1,6 @@
 ---
 source_url: https://platform.claude.com/docs/en/manage-claude/claude-code-analytics-api
-fetched_at: 2026-12-07T09:14:04.378357+00:00
+fetched_at: 2026-12-28T07:36:32.161171+00:00
 fetch_method: mintlify_md
 ---
 
@@ -202,7 +202,7 @@ The API returns data in the following format:
       },
       "model_breakdown": [
         {
-          "model": "claude-opus-5-5",
+          "model": "claude-opus-5-6",
           "tokens": {
             "input": 100000,
             "output": 35000,
