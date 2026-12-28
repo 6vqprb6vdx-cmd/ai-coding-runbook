@@ -1,27 +1,27 @@
 ---
-source_url: https://ai.google.dev/gemini-api/docs/eap/omni/omni?hl=pl
-fetched_at: 2026-12-21T06:39:20.010038+00:00
-title: "Generowanie i edytowanie film\u00f3w za pomoc\u0105 Gemini Omni Flash\u00a01.1 (program wcze\u015bniejszego dost\u0119pu) \u00a0|\u00a0 Google AI for Developers"
+source_url: https://ai.google.dev/gemini-api/docs/eap/omni/omni?hl=th
+fetched_at: 2026-12-28T07:36:22.236637+00:00
+title: "\u0e2a\u0e23\u0e49\u0e32\u0e07\u0e41\u0e25\u0e30\u0e41\u0e01\u0e49\u0e44\u0e02\u0e27\u0e34\u0e14\u0e35\u0e42\u0e2d\u0e14\u0e49\u0e27\u0e22 Gemini Omni Flash 1.1 (\u0e42\u0e1b\u0e23\u0e41\u0e01\u0e23\u0e21\u0e17\u0e14\u0e25\u0e2d\u0e07\u0e43\u0e0a\u0e49\u0e01\u0e48\u0e2d\u0e19\u0e40\u0e1b\u0e34\u0e14\u0e15\u0e31\u0e27) \u00a0|\u00a0 Google AI for Developers"
 ---
 
-![](https://ai.google.dev/_static/images/translated.svg?hl=pl)
+![](https://ai.google.dev/_static/images/translated.svg?hl=th)
 
-Google używa technologii AI do tłumaczenia treści na Twój preferowany język. Tłumaczenia wygenerowane przez AI mogą zawierać błędy.
+Google ใช้เทคโนโลยี AI เพื่อแปลเนื้อหาเป็นภาษาที่คุณต้องการ การแปลโดย AI อาจมีข้อผิดพลาด
 
-# Generowanie i edytowanie filmów za pomocą Gemini Omni Flash 1.1 (program wcześniejszego dostępu)
+# สร้างและแก้ไขวิดีโอด้วย Gemini Omni Flash 1.1 (โปรแกรมทดลองใช้ก่อนเปิดตัว)
 
-Gemini Omni Flash 1.1 (`gemini-omni-1.1-eap`) to wysokowydajny model multimodalny zaprojektowany do szybkiego generowania i edytowania filmów oraz sterowania kinowego.
-Gemini Omni Flash 1.1 całkowicie zastępuje poprzednie wersje Gemini Omni Flash, oferując lepszą jakość generowania, natywną multimodalność i możliwości edycji filmów z zachowaniem stanu:
+Gemini Omni Flash 1.1 (`gemini-omni-1.1-eap`) เป็นโมเดลมัลติโมดัลที่มีประสิทธิภาพสูง ซึ่งออกแบบมาสำหรับการสร้างและตัดต่อวิดีโอความเร็วสูง รวมถึงการควบคุมแบบภาพยนตร์
+Gemini Omni Flash 1.1 จะมาแทนที่ Gemini Omni Flash เวอร์ชันก่อนหน้าอย่างสมบูรณ์ โดยมีคุณภาพการสร้างที่ดีขึ้น ความสามารถในการประมวลผลข้อมูลหลายรูปแบบในตัว และความสามารถในการตัดต่อวิดีโอแบบมีสถานะ
 
-- **Natywna multimodalność:** model przetwarza jednocześnie tekst, obrazy, dźwięk i filmy, co zapewnia bardziej spójne, jednolite i kontrolowane dane wyjściowe.
-- **Edycja konwersacyjna:** dzięki interfejsowi [Interactions
-  API](https://ai.google.dev/gemini-api/docs/interactions-overview?hl=pl) możesz iteracyjnie udoskonalać
-  i edytować filmy za pomocą języka naturalnego. Opisz, co chcesz zmienić, a model zastosuje zmiany, zachowując te części filmu, które chcesz pozostawić.
-- **Wiedza o świecie:** Gemini Omni łączy wiedzę o fizyce z wiedzą Gemini o historii, nauce i kontekście kulturowym, wypełniając lukę między fotorealizmem a znaczącym opowiadaniem historii.
+- **ความสามารถในการประมวลผลข้อมูลหลายรูปแบบในตัว:** โมเดลนี้จะประมวลผลข้อความ รูปภาพ เสียง และวิดีโอพร้อมกัน ทำให้คุณได้เอาต์พุตที่สอดคล้องกันมากขึ้นและควบคุมได้
+- **การแก้ไขโดยใช้การสนทนา:** โมเดลนี้ใช้ [Interactions
+  API](https://ai.google.dev/gemini-api/docs/interactions-overview?hl=th) เพื่อให้คุณปรับแต่ง
+  และตัดต่อวิดีโอซ้ำๆ ได้ผ่านการสนทนาด้วยภาษาธรรมชาติ เพียงอธิบายสิ่งที่คุณต้องการเปลี่ยนแปลง แล้วโมเดลจะใช้การแก้ไขพร้อมกับเก็บส่วนของวิดีโอที่คุณต้องการไว้
+- **ความรู้เกี่ยวกับโลก:** Gemini Omni ผสานรวมความเข้าใจด้านฟิสิกส์เข้ากับความรู้ด้านประวัติศาสตร์ วิทยาศาสตร์ และบริบททางวัฒนธรรมของ Gemini เพื่อเชื่อมช่องว่างจากความสมจริงแบบภาพถ่ายไปสู่การเล่าเรื่องที่มีความหมาย
 
-## Generowanie filmu na podstawie tekstu
+## การสร้างวิดีโอจากข้อความ
 
-Wygeneruj film na podstawie prompta tekstowego. Model generuje film z dźwiękiem na podstawie opisu tekstowego. Aby uzyskać najlepsze wyniki, pisz prompty zawierające szczegóły, takie jak opis sceny, ruch kamery, oświetlenie i nastrój.
+สร้างวิดีโอจากพรอมต์ข้อความ โมเดลจะสร้างวิดีโอพร้อมเสียงตามคำอธิบายข้อความของคุณ เขียนพรอมต์โดยระบุรายละเอียดต่างๆ เช่น คำอธิบายฉาก การเคลื่อนไหวของกล้อง แสง และอารมณ์ เพื่อให้ได้ผลลัพธ์ที่ดีที่สุด
 
 ### Python
 
@@ -67,12 +67,12 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
 }'
 ```
 
-### Schemat odpowiedzi REST
+### สคีมาการตอบกลับ REST
 
-Pole wygody `interaction.output_video` jest dostępne **tylko w pakiecie SDK**.
-Gdy używasz bezpośrednio interfejsu REST API, dane wyjściowe filmu uzyskasz z tablicy `steps`.
+ฟิลด์ `interaction.output_video` ที่ใช้งานง่ายนี้เป็นฟิลด์ที่ใช้ได้กับ **SDK เท่านั้น**
+รับเอาต์พุตวิดีโอจากอาร์เรย์ `steps` เมื่อใช้ REST API โดยตรง
 
-**Nieprzetworzona struktura JSON REST:**
+**โครงสร้าง JSON ของ REST แบบข้อมูลดิบ**
 
 ```
 {
@@ -97,9 +97,9 @@ Gdy używasz bezpośrednio interfejsu REST API, dane wyjściowe filmu uzyskasz z
 }
 ```
 
-### Sterowanie formatem obrazu
+### ควบคุมสัดส่วนภาพ
 
-Aby utworzyć filmy w orientacji pionowej, ustaw `aspect_ratio` na `"9:16"`. Domyślnie używana jest orientacja pozioma (`16:9`).
+ตั้งค่า `aspect_ratio` เป็น `"9:16"` เพื่อสร้างวิดีโอแนวตั้ง โดยค่าเริ่มต้นจะเป็นแนวนอน (`16:9`)
 
 ### Python
 
@@ -157,11 +157,11 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
 }'
 ```
 
-### Ustawienia rozdzielczości
+### ตัวควบคุมความละเอียด
 
-#### Tryb wersji roboczej 360p
+#### โหมดร่าง 360p
 
-Aby generować lekkie klipy podglądu około 2 razy szybciej przy mniejszym zużyciu tokenów, użyj `resolution: "360p"` w `response_format`.
+ใช้ `resolution: "360p"` ใน `response_format` เพื่อสร้างคลิปตัวอย่างขนาดเล็กได้เร็วขึ้นประมาณ 2 เท่า โดยใช้โทเค็นน้อยลง
 
 ### Python
 
@@ -210,9 +210,9 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
   }'
 ```
 
-#### Wysoka rozdzielczość (1080p i 4K)
+#### ความละเอียดสูง (1080p และ 4K)
 
-Aby generować wyraźne filmy w wysokiej rozdzielczości, ustaw `resolution` na `"1080p"` lub `"4k"` w `response_format`.
+ตั้งค่า `resolution` เป็น `"1080p"` หรือ `"4k"` ใน `response_format` เพื่อสร้างวิดีโอความละเอียดสูงที่คมชัด
 
 ### Python
 
@@ -261,15 +261,15 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
   }'
 ```
 
-## Generowanie filmu na podstawie obrazu
+## การสร้างวิดีโอจากรูปภาพ
 
-Do prompta tekstowego możesz dodać obrazy referencyjne. W zależności od prompta model zdecyduje, jak użyć obrazu – ożywić zdjęcia produktów, ilustracje lub fotografie.
+คุณสามารถใส่รูปภาพอ้างอิงพร้อมกับพรอมต์ข้อความได้ โมเดลจะตัดสินใจว่าจะใช้รูปภาพอย่างไรเพื่อทำให้ภาพผลิตภัณฑ์ ภาพประกอบ หรือภาพถ่ายดูสมจริงขึ้น ทั้งนี้ขึ้นอยู่กับพรอมต์ของคุณ
 
-Poniższy przykład pokazuje, jak użyć obrazu referencyjnego przedstawiającego rysunek ryby wyskakującej z wody:
+ตัวอย่างต่อไปนี้แสดงวิธีใช้รูปภาพอ้างอิงเป็นภาพวาดของปลาที่กระโดดขึ้นจากน้ำ
 
-![Rysunek ryby wyskakującej z wody](https://ai.google.dev/static/gemini-api/docs/images/fish-jumping-inputimage.png?hl=pl)
+![ภาพวาดปลากระโดดขึ้นจากน้ำ](https://ai.google.dev/static/gemini-api/docs/images/fish-jumping-inputimage.png?hl=th)
 
-Z tym promptem:
+โดยใช้พรอมต์ต่อไปนี้
 
 ```
 turn this into realistic footage, using the drawing only as a guide for movement, do not show the drawing in the final video
@@ -328,10 +328,10 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
 }'
 ```
 
-### Odniesienie do obiektu
+### การอ้างอิงตัวแบบ
 
-Możesz wygenerować film z określonymi obiektami podanymi jako obrazy referencyjne.
-Na przykład poniższy kod pokazuje, jak podać 2 obrazy kota i włóczki, aby wygenerować film, na którym kot bawi się włóczką.
+คุณสามารถสร้างวิดีโอที่รวมตัวแบบที่เฉพาะเจาะจงซึ่งระบุเป็นรูปภาพอ้างอิง
+ตัวอย่างเช่น โค้ดต่อไปนี้แสดงวิธีใส่รูปภาพแมวและเส้นด้าย 2 รูปเพื่อสร้างวิดีโอแมวเล่นกับเส้นด้าย
 
 ### Python
 
@@ -389,17 +389,17 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
 }'
 ```
 
-### Parametr zadań
+### พารามิเตอร์งาน
 
-Opcjonalnie możesz ustawić parametr `task` w `video_config` w sekcji `generation_config`, aby wyraźnie określić zadanie generowania. Jeśli nie jest ustawiony, model automatycznie określa odpowiedni tryb na podstawie prompta i multimediów wejściowych.
+คุณสามารถตั้งค่าพารามิเตอร์ `task` ใน `video_config` ภายใต้ `generation_config` เพื่อกำหนดงานการสร้างอย่างชัดเจน (ไม่บังคับ) หากไม่ได้ตั้งค่า โมเดลจะกำหนดโหมดที่เหมาะสมโดยอัตโนมัติตามพรอมต์และสื่ออินพุต
 
-Obsługiwane wartości `task`:
+ค่า `task` ที่รองรับมีดังนี้
 
-- `text_to_video`: generuje film wyłącznie na podstawie prompta tekstowego.
-- `image_to_video`: generuje film na podstawie 1 lub 2 obrazów źródłowych (klatki początkowej i opcjonalnej klatki końcowej).
-- `reference_to_video`: generuje film na podstawie podanych multimediów jako materiałów referencyjnych.
-- `edit`: modyfikuje istniejący film.
-- `extend`: wydłuża istniejący klip wideo.
+- `text_to_video`: สร้างวิดีโอจากพรอมต์ข้อความเท่านั้น
+- `image_to_video`: สร้างวิดีโอจากรูปภาพต้นฉบับ 1 หรือ 2 รูป (เฟรมเริ่มต้นและเฟรมสิ้นสุดที่ไม่บังคับ)
+- `reference_to_video`: สร้างวิดีโอโดยใช้สื่อที่ระบุเป็นข้อมูลอ้างอิง
+- `edit`: แก้ไขวิดีโอที่มีอยู่
+- `extend`: ขยายวิดีโอคลิปที่มีอยู่
 
 ### Python
 
@@ -476,11 +476,11 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
   }'
 ```
 
-### Interpolacja klatek kluczowych
+### การประมาณค่าคีย์เฟรม
 
-Generuj ciągły film, który płynnie przechodzi między klatką początkową a klatką końcową. Jest to idealne rozwiązanie w przypadku orbit kamery, efektów powiększenia, sekwencji poklatkowych i płynnych klipów w pętli.
+สร้างวิดีโอต่อเนื่องที่เปลี่ยนจากเฟรมเริ่มต้นไปยังเฟรมสิ้นสุดได้อย่างราบรื่น วิธีนี้เหมาะอย่างยิ่งสำหรับการหมุนกล้อง เอฟเฟกต์การซูม การเปลี่ยนภาพแบบไทม์แลปส์ และคลิปที่วนซ้ำได้อย่างราบรื่น
 
-Podaj oba obrazy w tablicy wejściowej wraz z opisem pożądanego ruchu:
+ใส่รูปภาพทั้ง 2 รูปในอาร์เรย์อินพุตพร้อมกับคำอธิบายการเคลื่อนไหวที่ต้องการ
 
 ### Python
 
@@ -567,11 +567,11 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
   }'
 ```
 
-## Edycja filmów z zachowaniem stanu
+## การตัดต่อวิดีโอแบบมีสถานะ
 
-Generuj film i edytuj go iteracyjnie za pomocą promptów uzupełniających. Każda tura opiera się na poprzednim wyniku. Model zapamiętuje kontekst filmu, stosując zmiany i zachowując elementy, o których nie wspominasz. Użyj `previous_interaction_id`, aby śledzić historię rozmowy i stan wygenerowanego filmu bez ponownego przesyłania poprzedniego filmu.
+สร้างวิดีโอและตัดต่อวิดีโอซ้ำๆ โดยใช้พรอมต์ติดตามผล แต่ละรอบจะอิงตามผลลัพธ์ก่อนหน้า โมเดลจะจดจำบริบทของวิดีโอและใช้การเปลี่ยนแปลงของคุณพร้อมกับเก็บองค์ประกอบที่คุณไม่ได้กล่าวถึงไว้ ใช้ `previous_interaction_id` เพื่อติดตามประวัติการสนทนาและสถานะวิดีโอที่สร้างขึ้นโดยไม่ต้องอัปโหลดวิดีโอก่อนหน้าอีกครั้ง
 
-Poniższy przykład pokazuje, jak wygenerować pierwszy film, a następnie go edytować:
+ตัวอย่างต่อไปนี้แสดงวิธีสร้างวิดีโอแรกแล้วจึงตัดต่อวิดีโอ
 
 ### Python
 
@@ -631,18 +631,18 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
 }'
 ```
 
-Przykład początkowego filmu:
+ตัวอย่างวิดีโอเริ่มต้น
 
-Przykład edytowanego filmu:
+ตัวอย่างวิดีโอที่ตัดต่อแล้ว
 
-Każda tura rozmowy tworzy nowy film. Model rozumie kontekst z poprzednich tur, co pozwala wprowadzać stopniowe zmiany, takie jak dostosowywanie oświetlenia i zamiana tła, bez ponownego opisywania całej sceny.
+การสนทนาแต่ละรอบจะสร้างวิดีโอใหม่ โมเดลจะเข้าใจบริบทจากรอบก่อนหน้า ทำให้คุณทำการเปลี่ยนแปลงทีละน้อยได้ เช่น การปรับแสงและการเปลี่ยนพื้นหลัง โดยไม่ต้องอธิบายฉากทั้งหมดอีกครั้ง
 
-### Edytowanie własnych filmów
+### ตัดต่อวิดีโอของคุณเอง
 
-Prześlij filmy za pomocą interfejsu [Files API](https://ai.google.dev/gemini-api/docs/files?hl=pl), aby edytować je
-za pomocą Gemini Omni Flash 1.1.
+อัปโหลดวิดีโอโดยใช้ [Files API](https://ai.google.dev/gemini-api/docs/files?hl=th) เพื่อตัดต่อวิดีโอ
+ด้วย Gemini Omni Flash 1.1
 
-Poniższy przykład pokazuje, jak edytować ten oryginalny film:
+ตัวอย่างต่อไปนี้แสดงวิธีตัดต่อวิดีโอต้นฉบับต่อไปนี้
 
 ### Python
 
@@ -735,11 +735,11 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
   }'
 ```
 
-Przykład edytowanego filmu:
+ตัวอย่างวิดีโอที่ตัดต่อแล้ว
 
-## Wydłużanie sceny
+## ส่วนขยายฉาก
 
-Wydłużaj istniejące klipy wideo, korzystając z wcześniejszego kontekstu. Gemini Omni Flash 1.1 analizuje wcześniejszy ruch i kompozycję sceny, aby zachować ciągłość, tożsamość postaci i oświetlenie otoczenia w wydłużonym ujęciu.
+ขยายวิดีโอคลิปที่มีอยู่โดยใช้บริบทก่อนหน้า Gemini Omni Flash 1.1 จะวิเคราะห์การเคลื่อนไหวก่อนหน้าและการจัดองค์ประกอบฉากเพื่อรักษาความต่อเนื่อง ตัวตนของตัวละคร และแสงในสภาพแวดล้อมตลอดทั้งช็อตที่ขยาย
 
 ### Python
 
@@ -811,11 +811,11 @@ curl -X POST "https://generativelanguage.googleapis.com/v1beta/interactions?key=
   }'
 ```
 
-## Pobieranie filmów za pomocą identyfikatora URI
+## การดึงวิดีโอด้วย URI
 
-Aby pobierać wygenerowane filmy o rozmiarze większym niż 4 MB, użyj parametru `delivery="uri"` w
-`response_format`.
-Spowoduje to zwrócenie identyfikatora URI hostowanego przez Google, który możesz sondować, aż film będzie `ACTIVE`, a następnie go pobrać.
+ใช้พารามิเตอร์ `delivery="uri"` ใน
+`response_format` เพื่อดึงวิดีโอที่สร้างขึ้นซึ่งมีขนาดใหญ่กว่า 4 MB
+ระบบจะแสดง URI ที่โฮสต์โดย Google ซึ่งคุณสามารถโพลจนกว่าวิดีโอจะมีสถานะเป็น `ACTIVE` ก่อนที่จะดาวน์โหลด
 
 ### Python
 
@@ -930,7 +930,7 @@ curl -L -X GET "https://generativelanguage.googleapis.com/v1beta/files/$FILE_ID:
 echo "Done! Video saved to output.mp4"
 ```
 
-**Nieprzetworzona struktura JSON REST (URI):**
+**โครงสร้าง JSON ของ REST แบบข้อมูลดิบ (URI)**
 
 ```
 {
@@ -955,110 +955,109 @@ echo "Done! Video saved to output.mp4"
 }
 ```
 
-## Sprawdzone metody
+## แนวทางปฏิบัติแนะนำ
 
-- **Używaj dostarczania za pomocą identyfikatora URI w przypadku dużych filmów:** w przypadku filmów o rozmiarze większym niż 4 MB (>720p
-  jeśli jest dostępne) używaj `delivery="uri"` w `response_format`, aby uniknąć limitów
-  rozmiaru ładunku.
-- **Zoptymalizowana wydajność:** ustaw `background=false`, `store=false` i `stream=false`, aby przyspieszyć synchroniczne generowanie unarne. Pamiętaj, że ustawienie `store=false` oznacza, że wygenerowany film nie będzie można edytować w kolejnych turach za pomocą `previous_interaction_id`.
-- **Precyzja prompta:** więcej informacji znajdziesz w sekcji [Wskazówki dotyczące promptów](#prompt-guide)
-  szczegółów.
+- **ใช้การส่ง URI สำหรับวิดีโอขนาดใหญ่:** สำหรับวิดีโอที่มีขนาดใหญ่กว่า 4 MB (>720p
+  เมื่อพร้อมให้บริการ) ให้ใช้ `delivery="uri"` ใน `response_format` เพื่อหลีกเลี่ยงขีดจำกัดขนาดเพย์โหลด
+- **ประสิทธิภาพที่เพิ่มประสิทธิภาพ:** ตั้งค่า `background=false`, `store=false` และ `stream=false` เพื่อการสร้างแบบเอกภาคพร้อมกันที่เร็วขึ้น โปรดทราบว่าการตั้งค่า `store=false` หมายความว่าคุณจะแก้ไขวิดีโอที่สร้างขึ้นในรอบถัดไปโดยใช้ `previous_interaction_id` ไม่ได้
+- **ความแม่นยำของพรอมต์:** ดูส่วน[คำแนะนำในการเขียนพรอมต์](#prompt-guide)สำหรับ
+  รายละเอียด
 
-## Ograniczenia
+## ข้อจำกัด
 
-- Przesyłanie i edytowanie obrazów przedstawiających osoby niepełnoletnie nie jest obsługiwane w Europejskim Obszarze Gospodarczym, Szwajcarii i Wielkiej Brytanii.
-- Przesyłanie i edytowanie obrazów przedstawiających określone rozpoznawalne osoby nie jest obsługiwane.
-- Edytowanie przesłanych filmów nie jest obecnie dostępne dla użytkowników z Europejskiego Obszaru Gospodarczego (EOG), Szwajcarii i Wielkiej Brytanii (edytowanie filmów wygenerowanych przez model jest obsługiwane).
-- Przesyłanie odniesień audio nie jest obsługiwane w bieżącej wersji interfejsu API.
-- Schemat interfejsu API akceptuje odniesienia do filmów o długości do 3 sekund, ale model nie przetwarza ich obecnie prawidłowo.
-- Odniesienia do wielu filmów i wnioskowanie na ich podstawie nie są obsługiwane. Próba użycia promptów dotyczących wielu filmów może spowodować pogorszenie wydajności modelu lub nieoczekiwane dane wyjściowe.
-- Wydłużanie filmów i interpolacja filmów (generowanie filmu między pierwszą a ostatnią klatką) nie są obsługiwane.
-- Edytowanie głosu nie jest obsługiwane.
-- Udostępniona przepustowość nieobsługiwana.
-- Instrukcje systemowe, temperatura, `top_p`, sekwencje zatrzymania i prompty negatywne nie są obsługiwane (negatywne prompty możesz umieścić w zwykłym prompcie, np. „Nie rób X”).
-- Używanie filmów z YouTube jako źródła multimediów nie jest obsługiwane.
+- ระบบไม่รองรับการอัปโหลดและแก้ไขรูปภาพที่มีผู้เยาว์ในเขตเศรษฐกิจยุโรป สวิตเซอร์แลนด์ และสหราชอาณาจักร
+- ระบบไม่รองรับการอัปโหลดและแก้ไขรูปภาพที่มีบุคคลที่จดจำได้บางคน
+- ขณะนี้การแก้ไขวิดีโอที่อัปโหลดไม่พร้อมให้บริการสำหรับผู้ใช้ในเขตเศรษฐกิจยุโรป (EEA), สวิตเซอร์แลนด์ และสหราชอาณาจักร (ระบบรองรับการแก้ไขวิดีโอที่สร้างโดยโมเดล)
+- API เวอร์ชันปัจจุบันไม่รองรับการอัปโหลดข้อมูลอ้างอิงเสียง
+- สคีมา API ยอมรับข้อมูลอ้างอิงวิดีโอที่มีระยะเวลาไม่เกิน 3 วินาที แต่โมเดลยังประมวลผลข้อมูลอ้างอิงเหล่านี้ไม่ถูกต้องในขณะนี้
+- ระบบไม่รองรับการอ้างอิงหรือการให้เหตุผลในวิดีโอหลายรายการ การพยายามเขียนพรอมต์สำหรับวิดีโอหลายรายการอาจทำให้ประสิทธิภาพของโมเดลลดลงหรือได้เอาต์พุตที่ไม่คาดคิด
+- ระบบไม่รองรับการขยายวิดีโอและการประมาณค่าวิดีโอ (การสร้างวิดีโอระหว่างเฟรมแรกกับเฟรมสุดท้าย)
+- ระบบไม่รองรับการแก้ไขเสียง
+- ระบบไม่รองรับปริมาณงานที่จัดสรร
+- ระบบไม่รองรับคำแนะนำของระบบ อุณหภูมิ `top_p` ลำดับการหยุด และพรอมต์เชิงลบ (คุณสามารถใส่พรอมต์เชิงลบในพรอมต์ปกติได้ เช่น "อย่าทำ X")
+- ระบบไม่รองรับการใช้วิดีโอ YouTube เป็นแหล่งที่มาของสื่อ
 
-## Szczegóły techniczne
+## รายละเอียดทางเทคนิค
 
-- Wszystkie wygenerowane filmy zawierają znak wodny SynthID, który jest niewidoczny dla widzów, ale można go wykryć programowo w celu weryfikacji pochodzenia.
-- Czas generowania filmów zależy od czasu trwania, rozdzielczości i bieżącego obciążenia interfejsu API. Generowanie dłuższych filmów w wyższej rozdzielczości zajmuje więcej czasu.
-- Filtry bezpieczeństwa treści są stosowane zarówno do promptów wejściowych, jak i do wygenerowanych filmów (i zależą od regionu). Prompty, które naruszają zasady użytkowania, zostaną zablokowane.
-- Język angielski (EN) jest w pełni obsługiwany, ale inne języki nie zostały ocenione, więc mogą działać, ale wyniki mogą się różnić.
+- วิดีโอที่สร้างขึ้นทั้งหมดจะมีลายน้ำ SynthID ซึ่งผู้ชมมองไม่เห็น แต่สามารถตรวจจับได้โดยโปรแกรมเพื่อการยืนยันแหล่งที่มา
+- เวลาในการสร้างวิดีโอจะแตกต่างกันไปตามระยะเวลา ความละเอียด และปริมาณงานของ API ในปัจจุบัน วิดีโอที่มีระยะเวลานานขึ้นและความละเอียดสูงขึ้นจะใช้เวลาในการสร้างนานขึ้น
+- ระบบจะใช้ตัวกรองความปลอดภัยของเนื้อหากับทั้งพรอมต์อินพุตและวิดีโอที่สร้างขึ้น (และขึ้นอยู่กับภูมิภาคของคุณ) ระบบจะบล็อกพรอมต์ที่ละเมิดนโยบายการใช้งาน
+- ระบบรองรับภาษาอังกฤษ (EN) อย่างเต็มรูปแบบ แต่ยังไม่ได้ประเมินภาษาอื่นๆ ดังนั้นภาษาเหล่านั้นอาจใช้งานได้ แต่ผลลัพธ์อาจแตกต่างกันไป
 
-## Przewodnik po tworzeniu promptów Gemini Omni Flash
+## คู่มือการใช้พรอมต์ของ Gemini Omni Flash
 
-W tej sekcji znajdziesz wskazówki i przykłady dotyczące efektywnego tworzenia promptów w Gemini Omni Flash.
+ส่วนนี้มีเคล็ดลับและตัวอย่างเกี่ยวกับวิธีเขียนพรอมต์สำหรับ Gemini Omni Flash อย่างมีประสิทธิภาพ
 
-### Pojedyncza scena
+### ฉากเดียว
 
-Domyślnie Omni Flash spróbuje utworzyć film z kilkoma różnymi ujęciami.
-Na podstawie prompta spróbuje stworzyć ciekawą narrację.
+โดยค่าเริ่มต้น Omni Flash จะพยายามสร้างวิดีโอที่มีช็อตต่างๆ 2-3 ช็อต
+และจะพยายามสร้างเรื่องราวที่น่าสนใจตามพรอมต์
 
-Jeśli chcesz, aby film wyjściowy zawierał tylko 1 scenę, musisz to określić w prompcie:
+หากต้องการให้วิดีโอเอาต์พุตมีฉากเดียว คุณต้องเขียนพรอมต์ดังนี้
 
-- W jednej nieprzerwanej scenie
-- W jednym ciągłym ujęciu
-- Bez cięć scen
+- ในฉากเดียวที่ไม่ขาดตอน
+- ในช็อตเดียวต่อเนื่อง
+- ไม่มีการตัดฉาก
 
-Na przykład:
+เช่น
 
 ```
 Continuous, unbroken handheld shot of a fluffy tabby cat sitting on a sunny windowsill, looking out into a leafy garden. The cat's tail twitches slowly, and its ears rotate slightly toward ambient noises. Sunbeams illuminate dust motes in the air. Sound design: Gentle breeze, distant bird chirps. No dialogue.
 ```
 
-### Usuwanie niechcianych elementów
+### การนำองค์ประกอบที่ไม่ต้องการออก
 
-Jeśli wygenerowany film zawiera elementy, których nie chcesz, użyj prostych promptów negatywnych, aby ich uniknąć:
+หากวิดีโอที่สร้างขึ้นมีสิ่งที่คุณไม่ต้องการ ให้ใส่พรอมต์เชิงลบแบบง่ายๆ เพื่อหลีกเลี่ยงสิ่งเหล่านั้น
 
-- Bez dialogów
-- Bez ozdób
-- Bez dodatkowych efektów dźwiękowych
+- ไม่มีบทพูด
+- ไม่มีเครื่องประดับ
+- ไม่มีเอฟเฟกต์เสียงเพิ่มเติม
 
-### Prompty do edycji
+### พรอมต์สำหรับการตัดต่อ
 
-Do edycji filmów najlepiej sprawdzają się proste prompty. Zbyt szczegółowe prompty mogą prowadzić do niezamierzonych zmian.
+พรอมต์แบบง่ายๆ เหมาะที่สุดสำหรับการตัดต่อวิดีโอ พรอมต์ที่มีคำอธิบายมากเกินไปอาจทำให้เกิดการเปลี่ยนแปลงที่ไม่ต้องการ
 
-Oto więcej przykładów prostych promptów do edycji:
+ตัวอย่างพรอมต์การตัดต่อแบบง่ายๆ เพิ่มเติมมีดังนี้
 
-- Zmień ten film w anime
-- Załóż tej osobie modny kapelusz
-- Zmień oświetlenie na bardziej dramatyczne
-- Zmień tekst na znaku na „Omni Flash”
+- สร้างวิดีโอนี้ให้เป็นอนิเมะ
+- ใส่หมวกแฟชั่นให้บุคคลนี้
+- เปลี่ยนแสงให้ดูน่าทึ่งมากขึ้น
+- เปลี่ยนข้อความบนป้ายให้เป็น "Omni Flash"
 
-Podczas edytowania konkretnego aspektu filmu dodaj `"Keep everything else the same"`, aby zachować spójność wizualną.
+เมื่อตัดต่อวิดีโอในส่วนที่เฉพาะเจาะจง ให้ใส่ `"Keep everything else the same"` เพื่อรักษาความสอดคล้องของภาพ
 
-Oto kilka przykładów pokazujących, jak zastosować tę technikę:
+ตัวอย่างต่อไปนี้แสดงวิธีใช้เทคนิคนี้
 
-- **Unikaj:** `In the video of the man sitting on the sofa, please add a small
+- **สิ่งที่ควรหลีกความเสี่ยง:** `In the video of the man sitting on the sofa, please add a small
   black cat that runs from the right side of the screen, jumps onto his lap,
   and then he starts to stroke its head while looking down.`
-  - **Uprość:** `Add a cat that jumps onto his lap, he begins to pet it.
+  - **ปรับให้อ่านง่าย:** `Add a cat that jumps onto his lap, he begins to pet it.
     Keep everything else the same.`
-- **Unikaj:** `Please remove the cell phone that the person is holding in
+- **สิ่งที่ควรหลีกเลี่ยง:** `Please remove the cell phone that the person is holding in
   their hand and fill in the background so it looks like they are just holding
   their hand empty.`
-  - **Uprość:** `Make the phone invisible. Keep everything else the
+  - **ปรับให้อ่านง่าย:** `Make the phone invisible. Keep everything else the
     same.`
 
-### Promptowanie dźwięku
+### การเขียนพรอมต์สำหรับเสียง
 
-Domyślnie model spróbuje wygenerować odpowiednią ścieżkę dźwiękową do filmu. Nie zawsze będzie to zgodne z Twoimi oczekiwaniami. W prompcie możesz opisać typ dźwięku, który chcesz uzyskać. Jest to szczególnie ważne, jeśli chcesz dodać muzykę do filmu:
+โดยค่าเริ่มต้น โมเดลจะพยายามสร้างแทร็กเสียงที่เหมาะสมสำหรับวิดีโอ ซึ่งอาจไม่ใช่สิ่งที่คุณต้องการเสมอไป คุณสามารถใช้พรอมต์เพื่ออธิบายประเภทเสียงที่ต้องการได้ วิธีนี้มีประโยชน์อย่างยิ่งหากคุณต้องการใส่เพลงในวิดีโอ
 
-- Dodaj spokojną muzykę w tle
-- Film ma dynamiczny rytm techno
-- W tle słychać cichą, metaliczną audycję radiową z piosenką
+- ใส่เพลงประกอบที่ผ่อนคลาย
+- วิดีโอมีจังหวะเทคโนที่สนุกสนาน
+- เสียงเป็นเสียงวิทยุที่เบาและแหลมเล็กเล่นเพลงอยู่เบื้องหลัง
 
-### Kody czasowe zdarzeń
+### ช่วงเวลาของเหตุการณ์
 
-Możesz tworzyć prompty, aby określone elementy pojawiały się w filmie w określonych momentach. Nie jest wymagana precyzyjna składnia – możesz używać języka naturalnego. Jest to szczególnie przydatne podczas tworzenia własnych cięć scen, rytmu lub szybkich sekwencji.
-Oto kilka przykładów:
+คุณสามารถเขียนพรอมต์ให้สิ่งต่างๆ เกิดขึ้นในเวลาที่เฉพาะเจาะจงในวิดีโอได้ โดยไม่จำเป็นต้องใช้ไวยากรณ์ที่แม่นยำและคุณสามารถใช้ภาษาธรรมชาติได้ วิธีนี้มีประโยชน์อย่างยิ่งในการสร้างการตัดฉาก จังหวะ หรือลำดับการยิงแบบรัวๆ ของคุณเอง
+ดูตัวอย่างได้ดังนี้
 
-- Po 3 sekundach na scenę wchodzi kobieta.
-- W 5 sekundzie w ścieżce audio w tle zaczyna się refren.
-- Co 2 sekundy przełączaj się na nową klatkę.
-- W szybkiej sekwencji co pół sekundy (12 klatek przy 24 kl./s) zmieniaj scenę na nową lokalizację.
+- หลังจากผ่านไป 3 วินาที ผู้หญิงคนหนึ่งจะเข้ามาในฉาก
+- ที่ 5 วินาที ท่อนฮุกจะเริ่มเล่นในเสียงเบื้องหลัง
+- ตัดไปที่เฟรมใหม่ทุกๆ 2 วินาที
+- ในลำดับการยิงแบบรัวๆ ให้เปลี่ยนฉากเป็นตำแหน่งใหม่ทุกๆ ครึ่งวินาที (12 เฟรมที่ 24 เฟรมต่อวินาที)
 
-Możesz też użyć składni kodu czasowego:
+นอกจากนี้ คุณยังใช้ไวยากรณ์รหัสเวลาได้ด้วย
 
 ```
 [0-3s] A person is walking
@@ -1066,35 +1065,35 @@ Możesz też użyć składni kodu czasowego:
 [6-10s] They start running
 ```
 
-### Meta promptowanie
+### การเขียนพรอมต์เมตา
 
-Możesz poprosić Gemini Omni Flash, aby zwracał uwagę na ogólne cechy lub zasady generowania filmów:
+คุณสามารถขอให้ Gemini Omni Flash ให้ความสำคัญกับคุณสมบัติหรือหลักการทั่วไปของการสร้างวิดีโอได้ดังนี้
 
-- Zwróć uwagę na mikroszczegóły, ekspresję i synchronizację, aby stworzyć bardzo bogatą, szczegółową, ale całkowicie naturalną scenę.
-- Opisuj postacie i otoczenie bardzo szczegółowo.
-  Stosuj zasady projektowania kostiumów do postaci. Opisuj osoby, przedmioty i obiekty na scenie bardzo szczegółowo.
-- Dodaj do elementów tła wiele odpowiednich szczegółów, aby scena wyglądała realistycznie i naturalnie.
-- Utwórz szybki film, który co 1 sekundę pokazuje inny rzadki `[thing]`, z optymistyczną
-  muzyką i tekstem opisującym ten przedmiot.
+- พิจารณารายละเอียดเล็กๆ น้อยๆ การแสดงออก และเวลาเพื่อสร้างฉากที่สมบูรณ์และละเอียดมาก แต่ดูเป็นธรรมชาติทั้งหมด
+- อธิบายตัวละครและสภาพแวดล้อมอย่างละเอียด
+  ใช้หลักการออกแบบเครื่องแต่งกายกับตัวละคร ระบุบุคคล สิ่งของ และวัตถุในฉากอย่างชัดเจน
+- ใส่รายละเอียดที่เหมาะสมมากมายในองค์ประกอบพื้นหลังเพื่อให้ฉากดูสมจริงและเป็นธรรมชาติ
+- สร้างวิดีโอแบบรัวๆ ที่แสดง `[thing]` ที่แตกต่างกันและหายากทุกๆ 1 วินาที ใส่เพลงที่สนุกสนานและใส่ข้อความเพื่อติดป้ายกำกับสิ่งของ
 
-### Tekst w filmach
+### ข้อความในวิดีโอ
 
-Możesz tworzyć prompty, aby dodać tekst do filmu, a Gemini Omni wyrenderuje go w prawidłowy i czytelny sposób. Jeśli w filmie będzie występował naturalny tekst, nawet w elementach tła, warto określić, co ma on zawierać.
+คุณสามารถเขียนพรอมต์เพื่อใส่ข้อความในวิดีโอได้ และ Gemini Omni จะแสดงข้อความในลักษณะที่ถูกต้องและอ่านได้ หากวิดีโอจะมีข้อความที่เกิดขึ้นตามธรรมชาติ แม้แต่ในองค์ประกอบพื้นหลัง การกำหนดข้อความที่ควรแสดงก็อาจเป็นประโยชน์
 
-- Na ekranie wyświetla się po jednym słowie: „czy, wiesz, że, Omni, potrafi, tworzyć, świetny, tekst?” Każde słowo pojawia się na 1 sekundę w innym stylu animacji. Brak dialogów.
-- Na znaku ulicznym widnieje napis: „To jest generacja AI przez Omni”, na witrynie sklepu: „Wszystko, czego potrzebujesz, to AI”, a na tablicy rejestracyjnej samochodu: „OMN111”.
+- แสดงคำเดียวบนหน้าจอในแต่ละครั้ง: "did, you, know, that, Omni, can, do, awesome, text?" โดยแต่ละคำจะปรากฏเป็นเวลา 1 วินาทีพร้อมสไตล์ภาพเคลื่อนไหวที่แตกต่างกัน ไม่มีบทพูด
+- มีป้ายบอกทางที่เขียนว่า "This is an AI generation by Omni" มีหน้าร้านที่เขียนว่า "All you need AI" มีรถที่มีป้ายทะเบียน "OMN111"
 
-### Używanie tagów w promptach do ustawiania ról obrazów
+### การใช้แท็กในพรอมต์เพื่อตั้งค่าบทบาทของรูปภาพ
 
-Za pomocą tagów możesz powiązać przesłane multimedia z określonymi rolami generowania. Dzięki temu możesz określić, czy każdy obraz jest klatką początkową czy odniesieniem.
+คุณสามารถใช้แท็กเพื่อผูกสื่อที่อัปโหลดกับบทบาทการสร้างที่เฉพาะเจาะจง วิธีนี้ช่วยให้คุณระบุได้ว่ารูปภาพแต่ละรูปเป็นเฟรมเริ่มต้นหรือข้อมูลอ้างอิง
 
-- **`<FIRST_FRAME>`**: użyj obrazu jako klatki początkowej filmu, np. `<FIRST_FRAME> a woman is walking`
-- **`<IMAGE_REF_N>`**: użyj obrazu jako odniesienia, np. `in the
-  style of <IMAGE_REF_0> a woman <IMAGE_REF_1> is walking` (łączy odniesienie do stylu
-  z pierwszego obrazu i odniesienie do obiektu z drugiego obrazu).
-  Odniesienia do obrazów zaczynają się od 0.
+- **`<FIRST_FRAME>`**: ใช้รูปภาพเป็นเฟรมเริ่มต้นของวิดีโอ สำหรับ
+  ตัวอย่าง: `<FIRST_FRAME> a woman is walking`
+- **`<IMAGE_REF_N>`**: ใช้รูปภาพเป็นข้อมูลอ้างอิง เช่น `in the
+  style of <IMAGE_REF_0> a woman <IMAGE_REF_1> is walking` (รวมข้อมูลอ้างอิงสไตล์
+  จากรูปภาพแรกและข้อมูลอ้างอิงตัวแบบจากรูปภาพที่ 2)
+  ข้อมูลอ้างอิงรูปภาพจะเริ่มจาก 0
 
-Oto przykład z obrazami referencyjnymi:
+ตัวอย่างต่อไปนี้แสดงรูปภาพอ้างอิง
 
 ```
 [0-3s] A studio fashion sequence. Starting with woman <IMAGE_REF_0>, she is holding <IMAGE_REF_1>
@@ -1102,13 +1101,13 @@ Oto przykład z obrazami referencyjnymi:
 [6-10s] And finally another woman <IMAGE_REF_4> who is holding <IMAGE_REF_5> while walking.
 ```
 
-## Co dalej?
+## ขั้นตอนถัดไป
 
-- Zacznij korzystać z Gemini Omni Flash, eksperymentując w [Omni Quickstart Colab](https://colab.sandbox.google.com/github/google-gemini/cookbook/blob/main/quickstarts/Get_started_Omni.ipynb?hl=pl).
-- Dowiedz się, jak pisać jeszcze lepsze prompty, korzystając z naszego [wprowadzenia do projektowania promptów](https://ai.google.dev/gemini-api/docs/prompting-intro?hl=pl).
+- เริ่มต้นใช้งาน Gemini Omni Flash โดยทดลองใช้ใน [Omni Quickstart Colab](https://colab.sandbox.google.com/github/google-gemini/cookbook/blob/main/quickstarts/Get_started_Omni.ipynb?hl=th)
+- ดูวิธีเขียนพรอมต์ให้ดียิ่งขึ้นด้วย[บทนำเกี่ยวกับการออกแบบพรอมต์](https://ai.google.dev/gemini-api/docs/prompting-intro?hl=th)
 
-O ile nie stwierdzono inaczej, treść tej strony jest objęta [licencją Creative Commons – uznanie autorstwa 4.0](https://creativecommons.org/licenses/by/4.0/), a fragmenty kodu są dostępne na [licencji Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0). Szczegółowe informacje na ten temat zawierają [zasady dotyczące witryny Google Developers](https://developers.google.com/site-policies?hl=pl). Java jest zastrzeżonym znakiem towarowym firmy Oracle i jej podmiotów stowarzyszonych.
+เนื้อหาของหน้าเว็บนี้ได้รับอนุญาตภายใต้[ใบอนุญาตที่ต้องระบุที่มาของครีเอทีฟคอมมอนส์ 4.0](https://creativecommons.org/licenses/by/4.0/) และตัวอย่างโค้ดได้รับอนุญาตภายใต้[ใบอนุญาต Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) เว้นแต่จะระบุไว้เป็นอย่างอื่น โปรดดูรายละเอียดที่[นโยบายเว็บไซต์ Google Developers](https://developers.google.com/site-policies?hl=th) Java เป็นเครื่องหมายการค้าจดทะเบียนของ Oracle และ/หรือบริษัทในเครือ
 
-Ostatnia aktualizacja: 2026-09-10 UTC.
+อัปเดตล่าสุด 2026-09-10 UTC
 
-[[["Łatwo zrozumieć","easyToUnderstand","thumb-up"],["Rozwiązało to mój problem","solvedMyProblem","thumb-up"],["Inne","otherUp","thumb-up"]],[["Brak potrzebnych mi informacji","missingTheInformationINeed","thumb-down"],["Zbyt skomplikowane / zbyt wiele czynności do wykonania","tooComplicatedTooManySteps","thumb-down"],["Nieaktualne treści","outOfDate","thumb-down"],["Problem z tłumaczeniem","translationIssue","thumb-down"],["Problem z przykładami/kodem","samplesCodeIssue","thumb-down"],["Inne","otherDown","thumb-down"]],["Ostatnia aktualizacja: 2026-09-10 UTC."],[],[]]
+[[["เข้าใจง่าย","easyToUnderstand","thumb-up"],["แก้ปัญหาของฉันได้","solvedMyProblem","thumb-up"],["อื่นๆ","otherUp","thumb-up"]],[["ไม่มีข้อมูลที่ฉันต้องการ","missingTheInformationINeed","thumb-down"],["ซับซ้อนเกินไป/มีหลายขั้นตอนมากเกินไป","tooComplicatedTooManySteps","thumb-down"],["ล้าสมัย","outOfDate","thumb-down"],["ปัญหาเกี่ยวกับการแปล","translationIssue","thumb-down"],["ตัวอย่าง/ปัญหาเกี่ยวกับโค้ด","samplesCodeIssue","thumb-down"],["อื่นๆ","otherDown","thumb-down"]],["อัปเดตล่าสุด 2026-09-10 UTC"],[],[]]
